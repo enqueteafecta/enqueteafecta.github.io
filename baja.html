@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estoy de baja: cuánto cobro y quién me paga · ¿En qué te afecta?</title>
+<meta name="description" content="Calcula cuánto cobras de baja médica, quién te paga cada día y qué hacer si no te llega el dinero. Con la ley en la mano.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="baja.css">
+</head>
+<body>
+<header class="barra">
+  <a class="marca" href="index.html" aria-label="¿En qué te afecta?: ir al inicio">
+    <img src="img/logo.png" alt="">
+    <span>¿En Qué Te Afecta?</span>
+  </a>
+  <nav aria-label="Secciones">
+    <a href="index.html#ultimo">Noticias</a>
+    <a href="index.html#tucaso">Tu caso</a>
+    <a href="baja.html" aria-current="page">Estoy de baja</a>
+    <a href="guias.html" data-guias hidden>Guías</a>
+    <a href="#newsletter" data-domingo hidden>La semana en 2 minutos</a>
+  </nav>
+  <a class="btn btn-negro btn-peq" href="https://www.tiktok.com/@enqueteafecta.tv" target="_blank" rel="noopener">Síguenos</a>
+</header>
+
+<main>
+  <section class="hero collage">
+    <div class="hoja baja-hoja">
+      <div class="cabecera peq">
+        <div class="cab-nombre">¿En Qué Te Afecta?</div>
+        <div class="cab-linea"><span>EDICIÓN DIGITAL</span><span>@ENQUETEAFECTA.TV</span></div>
+      </div>
+
+      <div class="baja-tit">
+        <h1>Estoy de baja. <mark>¿Cuánto cobro?</mark></h1>
+        <p>Contesta todas las preguntas. Hasta que no acabes, no sale la cuenta.</p>
+      </div>
+
+      <div class="calc">
+        <div class="calc-izq">
+        <form id="calc" class="calc-datos">
+          <fieldset>
+            <legend>1. ¿Para quién trabajas?</legend>
+            <label class="opcion"><input type="radio" name="quien" value="empleado" checked><span>Para una empresa</span></label>
+            <label class="opcion"><input type="radio" name="quien" value="hogar"><span>En una casa: limpio o cuido a alguien</span></label>
+            <label class="opcion"><input type="radio" name="quien" value="autonomo"><span>Para mí: soy autónomo</span></label>
+            <label class="opcion"><input type="radio" name="quien" value="funcionario"><span>Para el Estado: soy funcionario</span></label>
+          </fieldset>
+          <div id="resto-datos" class="calc-datos">
+          <fieldset>
+            <legend>2. ¿Qué te ha pasado?</legend>
+            <label class="opcion"><input type="radio" name="causa" value="comun" checked><span>Me he puesto malo o me he hecho daño fuera del trabajo</span></label>
+            <label class="opcion"><input type="radio" name="causa" value="laboral"><span>Me he hecho daño trabajando, o yendo o volviendo del trabajo</span></label>
+          </fieldset>
+          <div class="campo">
+            <label for="base" id="base-tit">3. ¿Cuánto ganas al mes?</label>
+            <div class="con-unidad"><input id="base" type="number" inputmode="decimal" min="0" max="20000" step="any" placeholder="Ej.: 1500"><span>€</span></div>
+            <p class="ayuda" id="base-ayuda"></p>
+          </div>
+          <div class="campo">
+            <label for="dias">4. ¿Cuántos días vas a estar de baja?</label>
+            <div class="con-unidad"><input id="dias" type="number" inputmode="numeric" min="1" max="545" step="1" placeholder="Ej.: 30"><span>días</span></div>
+            <div class="rapidos" id="rapidos" role="group" aria-label="Elegir un tiempo">
+              <button type="button" data-dias="7">1 semana</button>
+              <button type="button" data-dias="30">1 mes</button>
+              <button type="button" data-dias="90">3 meses</button>
+              <button type="button" data-dias="180">6 meses</button>
+              <button type="button" data-dias="365">1 año</button>
+              <button type="button" data-dias="545">Año y medio</button>
+            </div>
+            <p class="ayuda">Elige un botón o escribe el número. Cuenta también sábados y domingos.</p>
+          </div>
+          <div class="campo" id="caja-trabajo">
+            <label for="trabajo">5. ¿En qué trabajas?</label>
+            <select id="trabajo"></select>
+            <div id="caja-provincia" hidden>
+              <label for="provincia">¿Y en qué provincia trabajas?</label>
+              <select id="provincia"></select>
+            </div>
+            <button type="button" class="btn-falta" id="no-encuentro">No encuentro mi trabajo</button>
+            <div id="caja-correo" aria-live="polite" hidden>
+              <p><b id="correo-titulo"></b> Rellena esto y lo buscamos por ti.</p>
+              <label for="falta-trabajo">¿En qué trabajas?</label>
+              <input id="falta-trabajo" type="text" maxlength="80" placeholder="Por ejemplo: jardinero">
+              <label for="falta-provincia">¿En qué provincia?</label>
+              <select id="falta-provincia"></select>
+              <label for="falta-email">¿A qué correo te contestamos?</label>
+              <input id="falta-email" type="email" maxlength="120" autocomplete="email" placeholder="tu@email.com">
+              <button type="button" class="btn btn-naranja" id="falta-enviar">Enviar</button>
+              <p class="ayuda" id="falta-msg" role="status"></p>
+              <p class="ayuda"><b>No nos digas qué enfermedad tienes.</b> <a href="privacidad.html#trabajo">Qué hacemos con tus datos</a></p>
+            </div>
+          </div>
+          <fieldset id="caja-convenio">
+            <legend>6. ¿Tu empresa te paga algo más?</legend>
+            <label class="opcion"><input type="radio" name="convenio" value="nose"><span>No lo sé</span></label>
+            <label class="opcion"><input type="radio" name="convenio" value="no"><span>No</span></label>
+            <label class="opcion"><input type="radio" name="convenio" value="si"><span>Sí, y sé cuánto</span></label>
+            <p class="ayuda"><a href="#miconvenio">¿Cómo lo sé?</a></p>
+            <div class="mejora" id="caja-mejora" hidden>
+              <p class="ayuda" id="mejora-caso"></p>
+              <div class="campo"><label for="pct-1">¿Cuánto te pagan?</label><div class="con-unidad"><input id="pct-1" type="number" inputmode="decimal" min="1" max="100" placeholder="100"><span>%</span></div></div>
+              <div class="campo"><label for="desde-1">¿Desde qué día?</label><div class="con-unidad"><input id="desde-1" type="number" inputmode="numeric" min="1" max="545" placeholder="1"><span>día</span></div></div>
+              <p class="ayuda"><b>100 %</b> es todo tu sueldo. <b>75 %</b> son 7,50 € de cada 10 €. El <b>día 1</b> es el primer día de tu baja.</p>
+              <p class="ayuda"><b>Ojo con los pluses.</b> Esta cuenta usa todo tu sueldo. Si tu convenio solo paga hasta el «sueldo base», cobrarás menos de lo que sale aquí. <a href="#pluses">¿Cuentan mis pluses?</a></p>
+            </div>
+          </fieldset>
+          </div>
+        </form>
+        </div>
+
+        <div class="calc-res">
+          <div id="res-cuenta" aria-live="polite">
+          <span class="etiqueta" id="res-tit">Tu resultado</span>
+          <div class="cifra" id="total"></div>
+          <p class="frente" id="frente"></p>
+          <p class="minimo" id="nota-mejora" hidden></p>
+          <div data-guias hidden><div class="gancho-guia" id="gancho-guia" hidden><p><span id="gancho-toca">Esto es lo que te toca.</span> <b>¿Es lo que pone en tu nómina?</b></p><a class="btn btn-naranja btn-peq" href="guias.html">Compruébalo con la guía</a><small><span class="oferta">Gratis: solo dejas tu correo</span></small></div></div>
+            <div class="ojo-cuenta" id="ojo-cuenta" hidden>
+              <p><b>Es una cuenta para hacerte una idea. No es una promesa.</b> Antes de contar con ese dinero, pregunta a <span id="ojo-quien">tu empresa o a la mutua</span>.</p>
+              <p><b>Te puede salir otra cosa si:</b></p>
+              <ul id="ojo-lista"></ul>
+              <p id="ojo-quitan"></p>
+            </div>
+          <div class="ficha-conv" id="ficha-conv" hidden></div>
+          </div>
+          <!-- baja.js reparte estos dos trozos entre las dos columnas para que no quede hueco -->
+          <div id="por-dias" hidden>
+            <p class="tramos-tit" id="tramos-tit"><b>Lo que manda la ley, día a día</b></p>
+            <div id="tramos"></div>
+            <p class="aviso" id="aviso"></p>
+          </div>
+          <div class="diario" id="diario" hidden>
+            <div><h3 id="diario-tit">Cuánto te dan cada día</h3>
+            <p class="ayuda">Cada casilla es un día. La 1 es tu primer día de baja. Debajo pone los euros de ese día.</p></div>
+            <div><div class="diario-nav"><button type="button" id="dia-antes" aria-label="Ver los días de antes">←</button><b id="diario-mes" aria-live="polite"></b><button type="button" id="dia-luego" aria-label="Ver los días siguientes">→</button></div>
+            <div class="diario-cal" id="diario-cal"></div>
+            <p class="ojo-plus" id="diario-cero" hidden></p>
+            <p id="diario-suma"></p>
+            <p class="ayuda">No te lo dan día a día: te lo pagan junto, como el sueldo. Son euros antes de quitarte los impuestos y la Seguridad Social.</p></div>
+          </div>
+          <div id="res-funcionario" hidden>
+            <span class="etiqueta">Funcionarios</span>
+            <p class="otro-tit">Tú tienes otras reglas.</p>
+            <p>Esta cuenta no vale para ti. Cada administración puede decidir cuánto paga en las bajas.</p>
+            <p><b>Qué hacer:</b> ve a la oficina de personal de tu trabajo y pregunta: «Si estoy de baja, ¿cuánto cobro y desde qué día?».</p>
+            <a class="enlace" href="https://muface.es/prestaciones/sociales/incapacidad/subsidio-temporal" target="_blank" rel="noopener">Si tienes MUFACE, míralo aquí →</a>
+          </div>
+        </div>
+      </div>
+      <div data-guias hidden><div id="aviso-guia"><div class="aviso-guia"><p><b>¿Te han pagado, pero no sabes si está bien?</b> Tenemos una <b>guía gratis</b> para revisar tu nómina paso a paso.</p><a class="btn btn-peq" href="guias.html">Ver la guía</a></div></div></div>
+      <p class="letra-peq calc-pie">Es una cuenta aproximada. No guardamos lo que contestas en las preguntas.</p>
+    </div>
+  </section>
+
+  <section class="bloque" id="facil">
+    <div class="bloque-tit"><h2>Te lo explico <mark>fácil</mark></h2></div>
+    <p class="entradilla">Estás malo y el médico te dice: «No vayas a trabajar». Eso es <b>estar de baja</b>. Mientras te curas te siguen dando dinero, pero menos. Y cambia según los días que lleves.</p>
+    <div class="facil">
+      <div class="cal" id="cal" role="img" aria-label="Calendario de 30 días. Días 1 a 3: nada. Días 4 a 20: 6 euros de cada 10. Desde el día 21: 7 euros y medio de cada 10."></div>
+      <ul class="cal-ley">
+        <li><h3>Días 1, 2 y 3</h3><p>La ley no te da <b>nada</b>. Mira si tu convenio sí.</p></li>
+        <li><h3>Del día 4 al 20</h3><p>De cada 10 € que ganas, te dan <b>6 €</b>.</p></li>
+        <li><h3>Desde el día 21, hasta el final</h3><p>De cada 10 € que ganas, te dan <b>7,50 €</b>. Aunque estés muchos meses.</p></li>
+      </ul>
+    </div>
+    <div class="dos-notas">
+      <p><b>¿Quién pone el dinero?</b> Hasta el día 15, tu empresa. Desde el 16, la Seguridad Social o una <b>mutua</b>, que es una entidad que trabaja con ella y paga muchas bajas en su lugar. Aun así, es tu empresa quien te lo adelanta con el sueldo, salvo excepciones.</p>
+      <p><b>¿Y si te hiciste daño trabajando?</b> Mejor: ese día cobras entero y, desde el día siguiente, 7,50 € de cada 10. No hay días sin cobrar.</p>
+    </div>
+    <p class="src">Fuente: <a href="https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/10952/28362/28365?changeLanguage=es" target="_blank" rel="noopener">Seguridad Social, cuánto se cobra</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a173" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 173</a> · <a href="https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/10952/28362/28370?changeLanguage=es" target="_blank" rel="noopener">Seguridad Social, quién paga</a></p>
+  </section>
+
+  <section class="bloque">
+    <div class="bloque-tit"><h2>¿No te sale <mark>la cuenta</mark>?</h2></div>
+    <div class="preguntas" id="preguntas">
+
+      <details id="miconvenio">
+        <summary>¿Cómo sé lo que paga mi convenio?</summary>
+        <p>El <b>convenio</b> es la lista de normas de tu trabajo. Puede darte más que la ley. Así lo sacas, trabajes en lo que trabajes:</p>
+        <ol class="camino">
+          <li><b>Averigua cuál es.</b> Míralo en tu contrato. Si no lo encuentras, pídeselo a tu empresa con el mensaje de abajo. Tiene que decirte su código y la fecha en que salió en el boletín oficial.</li>
+          <li><b>Ábrelo.</b> Búscalo por su nombre o su código en el <a href="https://expinterweb.mites.gob.es/regcon/" target="_blank" rel="noopener">buscador oficial de convenios</a>.</li>
+          <li><b>Busca la parte de las bajas.</b> Puede llamarse «incapacidad temporal», «enfermedad» o «complemento por baja». En el ordenador, pulsa Ctrl y F a la vez y escribe «incapacidad».</li>
+          <li><b>Apunta dos cosas:</b> hasta qué tanto por ciento paga y desde qué día. Fíjate en tu caso: puede poner una cosa para la enfermedad y otra para el accidente de trabajo.</li>
+        </ol>
+        <p><b>Un ejemplo inventado, para que veas cómo se lee.</b> Si pone: «La empresa completará hasta el 100 % del salario desde el cuarto día», en la calculadora pones <b>100 %</b> y día <b>4</b>.</p>
+        <button class="btn btn-naranja" type="button" data-poner>Poner mis datos en la calculadora</button>
+        <h4>Mensaje para pedírselo a tu empresa</h4>
+        <p class="mensaje" id="texto-convenio">Hola. ¿Me podéis decir por escrito qué convenio colectivo se me aplica? Necesito su nombre, su código, la fecha en que se publicó en el boletín oficial y hasta cuándo vale. Lo pido según el Real Decreto 723/2026. Gracias.</p>
+        <button class="btn btn-negro" id="copiar-convenio" type="button">Copiar el mensaje</button>
+        <p>Si ya trabajabas allí antes del 5 de octubre de 2026, que es cuando empezó a valer esa norma, la empresa tiene 30 días hábiles para contestarte desde que se lo pides.</p>
+        <div id="pedir">
+          <h4>¿No lo encuentras?</h4>
+          <p>Escríbenos y dinos en qué trabajas y en qué provincia. Así sabemos qué convenios leer primero.</p>
+          <a class="btn btn-naranja" data-correo href="mailto:convenios.enqueteafecta@gmail.com">No encuentro mi convenio</a>
+          <p class="ayuda">Se abrirá tu correo con el mensaje ya empezado. Si no se abre, escribe a <b id="correo">convenios.enqueteafecta@gmail.com</b> <button type="button" class="ver-todos" id="copiar-correo">Copiar el correo</button></p>
+          <p class="ayuda"><b>No nos cuentes qué enfermedad tienes</b> ni mandes papeles del médico. No hace falta. Usamos tu correo solo para buscar tu convenio y contestarte. Nos ayuda una inteligencia artificial, y una persona revisa la respuesta. <a href="privacidad.html">Qué hacemos con tus datos</a>.</p>
+        </div>
+        <p class="src">Fuente: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2026-19200#a3" target="_blank" rel="noopener">Real Decreto 723/2026, art. 3</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2026-19200#dt" target="_blank" rel="noopener">Real Decreto 723/2026, disposición transitoria</a></p>
+      </details>
+
+      <details id="cien">
+        <summary>¿Por qué mi compañero cobra todo y yo no?</summary>
+        <p>Imagina que la ley dice: «Dale al menos 6 galletas». Nadie puede darte menos. Pero tu empresa sí puede darte 10.</p>
+        <p>Muchas veces eso lo pone el <b>convenio</b>: la lista de normas de tu trabajo. Hay convenios que dan más que la ley y otros que no dan nada más.</p>
+        <p><b>Qué hacer:</b> averigua qué pone el tuyo. Te lo explicamos paso a paso.</p>
+        <a class="enlace" href="#miconvenio">Cómo sé lo que paga mi convenio →</a>
+        <p class="src">Fuente: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a238" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 238</a></p>
+      </details>
+
+      <details id="pluses">
+        <summary>¿Cuentan mis pluses?</summary>
+        <p>Un <b>plus</b> es un dinero extra que se suma a tu sueldo base. Por ejemplo, por trabajar de noche. Que cuente o no <b>depende de quién te pague</b>.</p>
+        <p><b>1. En lo que manda la ley, sí cuentan.</b> Miran todo lo que te pagaron por trabajar dos meses antes de la baja. Si ese mes cobraste el plus, cuenta. Estas cosas no cuentan:</p>
+        <ul>
+          <li>las <b>horas extra</b>, si te has puesto malo. Si te has hecho daño trabajando, sí cuentan;</li>
+          <li>lo que te dan para <b>viajes, comidas o dormir fuera</b> por trabajo, hasta un límite.</li>
+        </ul>
+        <p><b>2. En el extra de tu empresa, depende de tu convenio.</b> Mira qué palabras usa:</p>
+        <ul>
+          <li>Si solo dice <b>«sueldo base»</b> o <b>«salario base»</b>: tus pluses no cuentan para el extra.</li>
+          <li>Si nombra algún plus: cuenta ese. Por ejemplo, limpieza en Madrid nombra el sueldo base, la antigüedad y el plus de convenio.</li>
+          <li>Si habla de todo tu sueldo: mira si debajo quita algo.</li>
+        </ul>
+        <p><b>Un ejemplo inventado.</b> Ganas 1.500 € al mes: 1.200 € de sueldo base y 300 € de pluses. Tu convenio dice «hasta el 100 % del sueldo base». La empresa te completa hasta <b>1.200 €</b>, no hasta 1.500&nbsp;€.</p>
+        <p class="src">Fuente: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a147" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 147</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a171" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 171</a></p>
+      </details>
+
+      <details id="oficio">
+        <summary>¿Cambia según en qué trabaje?</summary>
+        <p>Cambia según tu <b>convenio</b>. Mira estos dos, si te pones malo:</p>
+        <ul>
+          <li><b>Banca:</b> la empresa pone lo que falta para llegar al 100 % de lo que marca el convenio, durante 18 meses.</li>
+          <li><b>Gasolineras:</b> si te pones malo, el convenio solo pone un extra si te ingresan en el hospital o si tu enfermedad está en su lista.</li>
+        </ul>
+        <p><b>Busca estas cuatro cosas en tu convenio:</b></p>
+        <ul>
+          <li>¿Me pagan los 3 primeros días?</li>
+          <li>¿Cuánto me dan: todo el sueldo o una parte?</li>
+          <li>¿Durante cuánto tiempo?</li>
+          <li>¿Vale para cualquier baja o solo para algunas?</li>
+        </ul>
+        <p class="src">Fuente: <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-47" target="_blank" rel="noopener">convenio de banca, art. 43</a> · <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21085" target="_blank" rel="noopener">convenio de gasolineras</a></p>
+      </details>
+
+      <details id="larga">
+        <summary>¿Y si estoy de baja muchos meses?</summary>
+        <p>Desde el día 21 te dan siempre lo mismo: <b>7,50 € de cada 10</b>. Da igual que lleves 1 mes, 4 meses o un año. La ley no te lo baja.</p>
+        <ul>
+          <li><b>Al llegar a 1 año:</b> los médicos de la Seguridad Social deciden si ya puedes trabajar o si necesitas más tiempo. Pueden darte hasta 180 días más, unos 6 meses.</li>
+          <li><b>Al llegar a año y medio (545 días):</b> la baja se acaba. La Seguridad Social mira si puedes volver a trabajar o si te da una pensión. Mientras lo decide, te sigue pagando.</li>
+        </ul>
+        <p><b>Ojo si tu empresa es pequeña.</b> Si tiene menos de 10 trabajadores y llevas más de 6 meses de baja, puede dejar de adelantarte el dinero. Tiene que avisar antes. No lo pierdes: lo pides a la mutua o a la Seguridad Social y te pagan ellas.</p>
+        <p class="src">Fuente: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a169" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 169</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a170" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 170</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a174" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 174</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1966-21078" target="_blank" rel="noopener">Orden de 25 de noviembre de 1966</a></p>
+      </details>
+
+      <details id="siempre">
+        <summary>¿La baja puede ser para siempre?</summary>
+        <p><b>No.</b> La baja dura como mucho año y medio (545 días). </p>
+        <p><b>¿Y si pasa ese año y medio y sigues malo?</b> No te dejan sin dinero de golpe. Pasa esto:</p>
+        <ol class="camino">
+          <li><b>La baja se acaba, pero sigues cobrando.</b> Te pagan el dinero de la baja hasta que la Seguridad Social te diga qué ha decidido.</li>
+          <li><b>La Seguridad Social estudia tu caso.</b> Tiene 3 meses para mirar si puedes volver a trabajar.</li>
+          <li><b>A veces espera un poco más.</b> Solo si sigues en tratamiento y cree que puedes mejorar. El tope son 2 años (730 días), contados desde el primer día de baja. No son 2 años más.</li>
+          <li><b>Te dice lo que ha decidido.</b> Desde ese día, ya no cobras el dinero de la baja.</li>
+        </ol>
+        <p><b>Un ejemplo.</b> Ana coge la baja el 1 de enero de 2027:</p>
+        <ul>
+          <li><b>Finales de junio de 2028:</b> cumple año y medio. Se acaba la baja, pero sigue cobrando.</li>
+          <li><b>Finales de septiembre de 2028:</b> se cumplen los 3 meses para decidir.</li>
+          <li><b>Finales de diciembre de 2028:</b> es el tope si han decidido esperar.</li>
+        </ul>
+        <p><b>Si te dicen que sí:</b> te dan la <b>incapacidad permanente</b>. Es para problemas graves que no parece que se vayan a curar. Ya no es una baja. Hay varios tipos, y la pueden revisar si mejoras o empeoras.</p>
+        <p><b>Si te dicen que no:</b> dejas de cobrar ese dinero. Para tener otra baja por lo mismo tienen que pasar más de 180 días, unos 6 meses. Hay una excepción: la Seguridad Social puede darte otra antes, una sola vez, si cree que te puedes recuperar.</p>
+        <p class="src">Fuente: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a169" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 169</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a174" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 174</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a193" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 193</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a194" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 194</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a200" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 200</a></p>
+      </details>
+
+      <details id="menos">
+        <summary>Llevo meses de baja y ahora me pagan menos. ¿Por qué?</summary>
+        <p>Sin ver tu nómina no podemos saberlo. Lo que sí sabemos: la ley no te baja esos 7,50 € de cada 10 con el tiempo.</p>
+        <p>Pero algunas empresas dan <b>un extra que se acaba</b>. Ejemplo: en seguridad privada, si te pones malo, el extra baja el día 41, vuelve a bajar el 61 y, como mucho, llega al día 100.</p>
+        <p><b>Qué hacer:</b> pon la nómina de este mes al lado de la del mes pasado. Busca qué número ha cambiado y pregunta por él. Mira también la línea de los impuestos, «IRPF».</p>
+        <p class="src">Fuente: <a href="https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/10952/28362/28365?changeLanguage=es" target="_blank" rel="noopener">Seguridad Social, cuánto se cobra</a> · <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-8569" target="_blank" rel="noopener">convenio de seguridad privada, art. 51</a></p>
+      </details>
+
+      <details id="mas">
+        <summary>¿Puedo cobrar más de baja que trabajando?</summary>
+        <p>A veces sí. Para hacer la cuenta no miran lo que ganas hoy. Miran lo que ganaste <b>dos meses antes</b>.</p>
+        <p>Ejemplo: te pones malo en diciembre y miran octubre. Si en octubre ganaste más, ahora cobras más. Si acabas de entrar en la empresa, la cuenta se hace de otra forma.</p>
+        <p><b>¿Tu baja empezó antes del 1 de diciembre de 2026?</b> Entonces la regla era otra: miraban el mes de antes, no dos.</p>
+        <p class="src">Fuente: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a171" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 171</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1972-944" target="_blank" rel="noopener">Decreto 1646/1972, art. 13</a></p>
+      </details>
+
+      <details id="cero">
+        <summary>¿Siempre se pierden los 3 primeros días?</summary>
+        <p>No siempre. <b>Cobras desde el día siguiente</b> si estás de baja por:</p>
+        <ul>
+          <li>hacerte daño trabajando, o una enfermedad causada por tu trabajo;</li>
+          <li>una regla que no te deja trabajar;</li>
+          <li>perder o interrumpir un embarazo, o estar ya en la semana 39 (aquí piden haber pagado un mínimo a la Seguridad Social, según tu edad);</li>
+          <li>una menopausia que no te deja trabajar;</li>
+          <li>heridas que te ha hecho tu marido, tu novio o tu ex, si eres mujer (hacen falta papeles oficiales, como una orden de protección);</li>
+          <li>donar un órgano. En este caso no te dan 6 ni 7,50: te dan 10 de cada 10.</li>
+        </ul>
+        <p>Y si tu convenio lo dice, también te pagan esos 3 días en una baja normal.</p>
+        <p class="src">Fuente: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a169" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 169</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a171" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 171</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a173" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 173</a></p>
+      </details>
+
+      <details id="cotiza">
+        <summary>Estando de baja, ¿este tiempo cuenta para jubilarme?</summary>
+        <p><b>Sí, cuenta.</b> Cada mes se mete un poco de dinero en una hucha de todos, que es la Seguridad Social. Cuando estás de baja se sigue metiendo: <b>una parte la pone tu empresa</b> y otra sale de lo que tú cobras. Eso es así hasta el día 545. Después ya no hay obligación.</p>
+        <p class="src">Fuente: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a144" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 144</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a174" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 174</a> · <a href="https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/10952/28362/28370?changeLanguage=es" target="_blank" rel="noopener">Seguridad Social, quién paga</a></p>
+      </details>
+
+      <details id="autonomo">
+        <summary>¿Y si trabajo para mí, si soy autónomo?</summary>
+        <p>Te dan lo mismo: nada los 3 primeros días, luego 6 € de cada 10 y luego 7,50 €. Pero a ti <b>te lo paga la mutua</b>, no una empresa. Si te haces daño trabajando, cobras 7,50 € de cada 10 desde el día siguiente.</p>
+        <p>La cuota de autónomo la sigues pagando tú los primeros 60 días. Después, la paga la mutua.</p>
+        <p class="src">Fuente: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a309" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 309</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a321" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 321</a></p>
+      </details>
+
+      <details id="hacienda">
+        <summary>¿Tengo que hacer la declaración de la renta por estar de baja?</summary>
+        <p>Estar de baja no te obliga por sí solo. Si el dinero te llega a través de tu empresa, para Hacienda te sigue pagando ella.</p>
+        <p>Puede cambiar si te paga la mutua o la Seguridad Social <b>directamente a ti</b>. Para Hacienda, entonces te han pagado dos: ellos y tu empresa. Si el segundo te dio más de 1.500 € en el año y entre los dos pasas de 15.876 €, tienes que hacer la declaración de la renta. Son los números de la renta de 2025.</p>
+        <p class="src">Fuente: <a href="https://sede.agenciatributaria.gob.es/Sede/Ayuda/25Presentacion/100/2.html" target="_blank" rel="noopener">Agencia Tributaria, quién tiene que declarar</a></p>
+      </details>
+
+    </div>
+    <button class="btn btn-negro mas-preguntas" id="mas-preguntas" type="button" aria-controls="preguntas" aria-expanded="false" hidden>Muestra más</button>
+  </section>
+
+  <section class="bloque" id="no-me-pagan">
+    <div class="bloque-tit"><h2>No me han <mark>pagado</mark></h2></div>
+    <p class="entradilla">Haz estas tres cosas, en este orden.</p>
+    <ol class="pasos">
+      <li><h3>Escribe a tu empresa</h3><p>Mejor por correo que hablando. Así puedes demostrar que lo pediste. Te dejamos el mensaje hecho aquí abajo.</p></li>
+      <li><h3>Avisa a la Inspección</h3><p>Son los que vigilan que las empresas cumplan. Tienes que decir quién eres, pero ellos no pueden contarle a tu empresa que has sido tú. <b>Guarda una copia:</b> te hace falta para el paso 3.</p><a class="enlace" href="https://oeitss.gob.es/tramites/personas-trabajadoras/denuncia" target="_blank" rel="noopener">Avisar a la Inspección de Trabajo →</a></li>
+      <li><h3>Pide que te paguen sin la empresa</h3><p>La Seguridad Social puede pagarte directamente a ti. Te pedirán la copia del paso 2. Si en tu trabajo tenéis mutua, pregunta a la mutua cómo se pide.</p><a class="enlace" href="https://www.seg-social.es/descarga/es/098180" target="_blank" rel="noopener">Papel de la Seguridad Social (PDF) →</a></li>
+    </ol>
+    <div class="carta-papel">
+      <p id="texto-carta">Hola:
+
+Estoy de baja médica desde el [fecha]. Todavía no he cobrado la baja del mes de [mes].
+
+Os pido que me la paguéis en los próximos [5] días. Si no podéis, explicadme el motivo por escrito.
+
+Si no la recibo, avisaré a la Inspección de Trabajo y pediré que me pague directamente la mutua o la Seguridad Social.
+
+Un saludo,
+[tu nombre y DNI]</p>
+      <button class="btn btn-naranja" id="copiar" type="button">Copiar el mensaje</button>
+      <p class="ayuda">Cambia lo que está entre [corchetes] antes de enviarlo.</p>
+    </div>
+    <p class="src">Fuente: <a href="https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/10952/28362/28370?changeLanguage=es" target="_blank" rel="noopener">Seguridad Social, quién paga</a> · <a href="https://www.seg-social.es/descarga/es/098180" target="_blank" rel="noopener">formulario IT-1</a> · <a href="https://oeitss.gob.es/tramites/personas-trabajadoras/denuncia" target="_blank" rel="noopener">Inspección de Trabajo</a></p>
+  </section>
+
+  <section class="bloque" id="in-itinere">
+    <div class="bloque-tit"><h2>Me caí yendo al trabajo <mark>y me pagan menos</mark></h2></div>
+    <p class="entradilla">Si te haces daño yendo o volviendo del trabajo, puede contar como si te lo hubieras hecho trabajando. Y entonces cobras más dinero. Pero a veces en el papel ponen «enfermedad común», que es como si te hubieras puesto malo en casa. Se puede pedir que lo cambien.</p>
+    <ol class="pasos">
+      <li><h3>Guarda las pruebas</h3><p>El papel de urgencias, el de la baja, el parte del coche si lo hay y quién te vio.</p></li>
+      <li><h3>Pide que lo cambien</h3><p>Lo puedes pedir tú a la Seguridad Social con este papel. Tiene un nombre raro: «determinación de contingencia».</p><a class="enlace" href="https://www.seg-social.es/descarga/es/189095" target="_blank" rel="noopener">Bajar el papel (PDF) →</a></li>
+      <li><h3>Hazlo pronto</h3><p>Cuando se revisa lo que ya te estaban pagando, la ley pone un límite: como mucho, 3 meses hacia atrás desde que lo pides.</p></li>
+    </ol>
+    <p class="src">Fuente: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a156" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 156</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a53" target="_blank" rel="noopener">Ley de la Seguridad Social, art. 53</a> · <a href="https://www.seg-social.es/descarga/es/189095" target="_blank" rel="noopener">formulario de determinación de contingencia</a></p>
+  </section>
+
+  <!-- NEWSLETTER: la misma lista que el cuadro de la portada -->
+  <section class="bloque" id="newsletter" data-domingo hidden>
+    <div class="correo">
+      <h2>El resumen de la semana, <mark>gratis</mark>.</h2>
+      <p>Es nuestra newsletter: un correo que te mandamos cada domingo. Te contamos las cinco noticias de la semana que más tocan tu bolsillo. Se lee en dos minutos.</p>
+      <form id="form-newsletter">
+        <input type="email" name="email" required autocomplete="email" placeholder="tu@email.com" aria-label="Tu email">
+        <button class="btn btn-naranja" type="submit">Apuntarme</button>
+      </form>
+      <p class="letra-peq msg" id="newsletter-msg" role="status">Gratis. Te puedes borrar cuando quieras. <a href="privacidad.html#domingo">Qué hacemos con tus datos</a></p>
+    </div>
+  </section>
+
+  <section class="bloque">
+    <div class="fuentes">
+      <p><b>De dónde sale todo esto:</b>
+        <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a169" target="_blank" rel="noopener">Ley General de la Seguridad Social, arts. 47, 53, 144, 147, 156, 169 a 174, 193, 194, 200, 238, 248, 251, 283, 309, 318 y 321 (BOE)</a> ·
+        <a href="https://sede.agenciatributaria.gob.es/Sede/Ayuda/25Presentacion/100/2.html" target="_blank" rel="noopener">Agencia Tributaria, obligación de declarar</a> ·
+        convenios publicados en el BOE y en los boletines oficiales de cada provincia · formularios de la Seguridad Social.</p>
+      <p>Revisado el 19 de diciembre de 2026. Es información general. Si tu caso es complicado, pregunta a tu sindicato, a un graduado social o a un abogado laboralista.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <p><a href="index.html">← Volver a las noticias</a></p>
+  <p><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a></p>
+  <p>¿En qué te afecta? · Hecho en España · Sin bandos y con fuentes</p>
+</footer>
+<script src="hosteleria.js"></script>
+<script src="limpieza.js"></script>
+<script src="baja.js"></script>
+<script src="menu.js"></script>
+<script src="brevo.js"></script>
+<script>
+  conectarBrevo(document.querySelector("#form-newsletter"), FORMULARIO.domingo, document.querySelector("#newsletter-msg"));
+</script>
+</body>
+</html>

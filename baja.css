@@ -1,0 +1,215 @@
+/* Página «Estoy de baja»: calculadora y ayuda */
+.baja-hoja { max-width: 1080px; margin: 0 auto; }
+.baja-tit { padding: 26px clamp(18px, 4vw, 44px) 0; text-align: center; }
+.baja-tit h1 { font: 900 clamp(34px, 5.4vw, 64px)/1.05 var(--titulo); letter-spacing: -.02em; margin: 0 0 10px; }
+.baja-tit p { font-size: 18px; margin: 0; }
+
+.calc { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(22px, 4vw, 44px); padding: 28px clamp(18px, 4vw, 44px) 10px; }
+.calc-datos { display: grid; gap: 20px; align-content: start; min-width: 0; }
+.calc fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 8px; min-width: 0; }
+.calc legend, .campo > label { font: 800 16px var(--texto); padding: 0; margin-bottom: 8px; display: block; }
+
+.opcion { display: block; cursor: pointer; position: relative; }
+.opcion[hidden] { display: none; }
+.opcion input { position: absolute; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.opcion span { display: block; padding: 11px 14px 11px 42px; border: 2px solid var(--negro); background: #fff; font-weight: 600; font-size: 15px; line-height: 1.3; position: relative; }
+.opcion span::before { content: ""; position: absolute; left: 13px; top: 50%; translate: 0 -50%; width: 17px; height: 17px; border: 2px solid var(--negro); border-radius: 50%; background: #fff; }
+.opcion.suelta span::before { border-radius: 0; }
+.opcion input:checked + span { background: var(--naranja); font-weight: 800; }
+.opcion input:checked + span::before { background: var(--negro); box-shadow: inset 0 0 0 3px #fff; }
+.opcion input:focus-visible + span { outline: 3px solid var(--negro); outline-offset: 3px; }
+
+.con-unidad { display: flex; border: 2px solid var(--negro); background: #fff; }
+.con-unidad input { flex: 1; min-width: 0; border: 0; background: none; font: 900 26px var(--texto); padding: 9px 14px; }
+.con-unidad:focus-within { outline: 3px solid var(--naranja); }
+.con-unidad input:focus { outline: 0; }
+.con-unidad span { font: 800 16px var(--texto); padding: 0 16px; display: grid; place-items: center; background: var(--negro); color: #fff; }
+.ayuda { font-size: 14px; color: #444; margin: 7px 0 0; }
+.rapidos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
+.rapidos button { font: 600 14px var(--texto); padding: 12px 4px; border: 2px solid var(--negro); background: #fff; color: inherit; cursor: pointer; }
+.rapidos button[aria-pressed="true"] { background: var(--naranja); font-weight: 800; }
+.rapidos button:focus-visible { outline: 3px solid var(--negro); outline-offset: 2px; }
+
+.calc-res { border-left: 2px solid var(--negro); padding-left: clamp(22px, 4vw, 44px); min-width: 0; }
+.cifra { font: 900 clamp(50px, 7vw, 80px)/1.05 var(--titulo); letter-spacing: -.02em; margin: 12px 0 4px; }
+.frente { font-size: 16px; margin: 0 0 18px; }
+.tramo { display: grid; grid-template-columns: 1fr auto; gap: 1px 14px; padding: 11px 0; border-top: 1px solid rgba(17,17,17,.35); }
+.tramo b { font-size: 15px; }
+.tramo .eur { font: 900 18px var(--texto); text-align: right; font-variant-numeric: tabular-nums; }
+.tramo small { font-size: 14px; color: #444; grid-column: 1 / -1; }
+.tramo .linea { grid-column: 1 / -1; height: 9px; background: rgba(17,17,17,.12); margin-top: 6px; }
+.tramo .linea i { display: block; height: 100%; background: var(--naranja); }
+.aviso { font-size: 14px; border-top: 2px solid var(--negro); padding-top: 12px; margin: 4px 0 0; }
+.calc-pie { color: #555; text-align: center; padding: 0 20px 24px; margin: 14px 0 0; }
+
+.preguntas { display: grid; gap: 14px; }
+.preguntas details { background: #fff; border: 2px solid var(--negro); }
+.preguntas summary { cursor: pointer; list-style: none; font: 900 clamp(19px, 2.1vw, 24px)/1.25 var(--titulo); padding: 16px 56px 16px 20px; position: relative; }
+.preguntas summary::-webkit-details-marker { display: none; }
+.preguntas summary::after { content: "+"; position: absolute; right: 18px; top: 50%; translate: 0 -50%; font: 900 28px/1 var(--texto); color: var(--negro); }
+.preguntas details[open] summary::after { content: "–"; }
+.preguntas details[open] summary { background: var(--naranja); border-bottom: 2px solid var(--negro); }
+.preguntas details > :not(summary) { margin: 14px 20px; max-width: 44em; }
+.preguntas li { margin: 5px 0; }
+.enlace { display: inline-block; font-weight: 800; text-decoration-color: var(--naranja); text-decoration-thickness: 3px; text-underline-offset: 3px; }
+
+.entradilla { font-size: 18px; max-width: 42em; margin: 0 0 22px; }
+.pasos { list-style: none; counter-reset: p; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin: 0; padding: 0; background: var(--papel); border: 2px solid var(--negro); }
+.pasos li { counter-increment: p; padding: 20px 22px 24px; }
+.pasos li + li { border-left: 2px solid var(--negro); }
+.pasos li::before { content: counter(p); font: 900 46px/1 var(--titulo); color: var(--negro); background: linear-gradient(transparent 55%, var(--naranja) 55% 92%, transparent 92%); padding: 0 6px; }
+.pasos h3 { font: 900 22px/1.15 var(--titulo); margin: 12px 0 8px; }
+.pasos p { margin: 0 0 10px; }
+.carta-papel { margin-top: 26px; background: #fff repeating-linear-gradient(0deg, transparent 0 27px, rgba(17,17,17,.07) 27px 28px); border: 2px solid var(--negro); padding: 24px clamp(18px, 4vw, 36px); }
+.carta-papel p { white-space: pre-line; margin: 0 0 20px; font-size: 16px; line-height: 28px; max-width: 46em; }
+.fuentes { border-top: 4px solid var(--negro); padding-top: 14px; font-size: 14px; color: #444; }
+
+/* aviso en la portada */
+.banda-baja { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 24px; background: var(--papel); border: 2px solid var(--negro); padding: clamp(22px, 3.4vw, 38px); text-decoration: none; }
+.banda-baja p { margin: 10px 0 0; font-size: 17px; max-width: 36em; }
+
+@media (max-width: 820px) {
+  .calc, .pasos, .banda-baja { grid-template-columns: minmax(0, 1fr); }
+  .calc-res { border-left: 0; border-top: 2px solid var(--negro); padding: 24px 0 0; }
+  .pasos li + li { border-left: 0; border-top: 2px solid var(--negro); }
+  .banda-baja .btn { justify-self: start; }
+}
+/* que nada se salga en pantallas estrechas */
+.calc-datos, .calc fieldset { grid-template-columns: minmax(0, 1fr); }
+.banda-baja h2 { font-size: clamp(30px, 3.8vw, 48px); }
+.banda-baja mark { display: inline-block; }
+.banda-baja > * { min-width: 0; }
+
+/* convenio y otros casos */
+#resto-datos[hidden], .calc fieldset[hidden], .mejora[hidden] { display: none; }
+.mejora { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; align-items: end; padding-top: 10px; }
+.mejora .campo > label { font-size: 14px; }
+.mejora .ayuda { grid-column: 1 / -1; margin: 0; }
+.minimo { background: #fff; border: 2px solid var(--negro); padding: 12px 14px; margin: 0 0 18px; font-size: 15px; }
+.otro-tit { font: 900 clamp(28px, 3.4vw, 40px)/1.1 var(--titulo); margin: 16px 0 12px; }
+
+/* te lo explico fácil */
+.facil { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(20px, 4vw, 48px); align-items: center; }
+.cal { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.cal span { aspect-ratio: 1; border: 2px solid var(--negro); font: 900 clamp(15px, 2vw, 21px)/1 var(--texto); display: grid; place-items: center;
+  background: linear-gradient(to top, var(--naranja) var(--p), #fff var(--p)); }
+.cal-ley { list-style: none; margin: 0; padding: 0; }
+.cal-ley li { padding: 16px 0; border-top: 2px solid var(--negro); }
+.cal-ley li:last-child { border-bottom: 2px solid var(--negro); }
+.cal-ley h3 { font: 900 24px/1.15 var(--titulo); margin: 0 0 4px; }
+.cal-ley p { margin: 0; font-size: 18px; }
+.dos-notas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px clamp(20px, 4vw, 48px); margin-top: 24px; font-size: 17px; }
+.dos-notas p { margin: 0; }
+#base-ayuda, .calc .ayuda { font-size: 15px; }
+@media (max-width: 820px) { .facil, .dos-notas { grid-template-columns: minmax(0, 1fr); } }
+
+.campo[hidden], .ficha-conv[hidden] { display: none; }
+#trabajo, #provincia { width: 100%; min-width: 0; font: 700 16px var(--texto); padding: 13px 12px; border: 2px solid var(--negro); border-radius: 0; background: #fff; color: inherit; }
+#trabajo:focus-visible, #provincia:focus-visible { outline: 3px solid var(--naranja); }
+.ficha-conv { border: 2px solid var(--negro); border-top: 8px solid var(--naranja); background: #fff; padding: 16px 18px; margin: 0 0 18px; font-size: 15px; }
+.ficha-conv h3 { font: 900 21px/1.2 var(--titulo); margin: 0 0 8px; }
+.ficha-conv ul { margin: 0 0 12px; padding-left: 20px; }
+.ficha-conv li { margin: 5px 0; }
+.ficha-conv p { margin: 0 0 10px; }
+.src { font-size: 13px; color: #555; margin-top: 14px; }
+.ver-todos { font: 800 14px var(--texto); border: 0; background: none; padding: 6px 2px; color: inherit; cursor: pointer; text-decoration: underline var(--naranja) 3px; text-underline-offset: 3px; }
+#caja-provincia { margin-top: 16px; }
+#caja-provincia[hidden] { display: none; }
+#caja-provincia label { font: 800 16px var(--texto); display: block; margin-bottom: 8px; }
+.camino { list-style: none; counter-reset: c; margin: 0 0 16px; padding: 0; }
+.camino li { counter-increment: c; position: relative; padding: 0 0 14px 46px; min-height: 34px; }
+.camino li::before { content: counter(c); position: absolute; left: 0; top: 0; width: 30px; height: 30px; display: grid; place-items: center; background: var(--naranja); border: 2px solid var(--negro); font: 900 15px/1 var(--texto); }
+.camino li:not(:last-child)::after { content: ""; position: absolute; left: 14px; top: 34px; bottom: 0; width: 2px; background: var(--negro); }
+.minimo[hidden] { display: none; }
+.mejora input::placeholder { color: #b9b3a6; }
+.mensaje { border: 2px solid var(--negro); background: var(--papel); padding: 14px 16px; }
+details h4 { font: 900 19px/1.2 var(--titulo); margin: 24px 0 10px; }
+#correo { overflow-wrap: anywhere; }
+#caja-correo { margin-top: 14px; background: #fff; border: 2px solid var(--negro); border-left: 8px solid var(--naranja); padding: 16px 18px; }
+#caja-correo[hidden] { display: none; }
+#caja-correo p { margin: 0 0 12px; }
+#caja-correo p:last-child { margin: 0; }
+#caja-correo .btn { margin-bottom: 14px; }
+
+
+
+/* textos más claros del resultado */
+.tramos-tit { margin: 18px 0 0; }
+.ficha-conv .raras { font-size: 15px; border-left: 4px solid var(--naranja); padding-left: 10px; }
+#base::placeholder, #dias::placeholder { color: #767676; font-weight: 600; }
+#total:empty { display: none; }
+.ficha-conv .ojo-plus { background: #ffd9b0; border: 2px solid #111; padding: 10px 12px; }
+
+/* calendario con los euros de cada día */
+.diario { margin-top: 22px; border-top: 2px solid #111; padding-top: 16px; }
+.diario h3 { margin: 0 0 6px; font: 900 24px/1.15 "Playfair Display", serif; }
+.diario label { display: block; margin-top: 12px; font-weight: 700; }
+.diario input { margin: 6px 0; padding: 10px 12px; border: 2px solid #111; background: #fff; font: 700 17px Montserrat, sans-serif; max-width: 100%; }
+.diario-nav { display: flex; align-items: center; justify-content: space-between; margin: 14px 0 8px; }
+.diario-nav button { width: 48px; height: 44px; border: 2px solid #111; background: var(--naranja); font-size: 20px; font-weight: 800; cursor: pointer; }
+.diario-nav button:disabled { background: #ddd5ca; color: #6b645b; cursor: default; }
+.diario-cal { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
+.diario-cal span { display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 50px; padding: 3px 0 6px; border: 1.5px solid #111; background: linear-gradient(to top, #ffb366 var(--p), #fff var(--p)); }
+.diario-cal small { font-size: 11px; line-height: 1.2; }
+.diario-cal b { font-size: 13px; letter-spacing: -.3px; }
+
+.calc-izq, .calc-izq > * { min-width: 0; }
+.calc-izq > #por-dias { margin-top: 24px; }
+@media (min-width: 821px) {
+  .calc > .diario { grid-column: 1 / 3; margin-top: 0; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(22px, 4vw, 44px); padding-top: 24px; }
+  .calc > .diario[hidden] { display: none; }
+  .calc > .diario .diario-nav { margin-top: 0; }
+}
+
+/* mientras no hay resultado, «Tu resultado» baja contigo y no deja la columna vacía */
+@media (min-width: 821px) { .sin-res #res-cuenta, .sin-res #res-funcionario { position: sticky; top: 110px; } }
+
+/* el € de cada día: al lado del número si cabe; si la casilla es estrecha, debajo */
+.diario > div:last-child { container-type: inline-size; min-width: 0; }
+.diario-cal span { height: 56px; }
+.diario-cal b { box-sizing: border-box; padding: 0 2px; text-align: center; line-height: 1.15; width: 100%; overflow-wrap: normal; }
+.diario-cal u { text-decoration: none; }
+@container (min-width: 415px) { .diario-cal span { height: 52px; } .diario-cal b { white-space: nowrap; } }
+
+/* «No encuentro mi trabajo» */
+.btn-falta { display: block; margin-top: 10px; width: 100%; padding: 12px 14px; border: 2px dashed var(--negro); background: none; color: inherit; font: 800 16px var(--texto); cursor: pointer; }
+.btn-falta:hover, .btn-falta:focus-visible { background: var(--naranja); border-style: solid; }
+#caja-correo label { display: block; font: 800 15px var(--texto); margin: 0 0 6px; }
+#caja-correo input, #caja-correo select { width: 100%; min-width: 0; box-sizing: border-box; font: 600 16px var(--texto); padding: 12px; border: 2px solid var(--negro); border-radius: 0; background: #fff; color: inherit; margin: 0 0 14px; }
+#caja-correo .mal { color: #b00020; font-weight: 700; }
+#caja-correo .hecho { background: #fff3e2; border: 2px solid var(--negro); padding: 12px; }
+#falta-msg { overflow-wrap: anywhere; }
+#falta-msg:empty { display: none; }
+#falta-enviar:disabled { opacity: .6; cursor: default; }
+
+/* pantallas estrechas: la cifra encoge para no salirse de su casilla */
+@container (max-width: 300px) { .diario-cal { gap: 1px; } .diario-cal b { font-size: 11px; letter-spacing: -.5px; } }
+
+#diario-cero { background: #ffd9b0; border: 2px solid #111; padding: 10px 12px; margin: 12px 0; }
+
+/* «no es una promesa»: lo que puede cambiar la cuenta */
+.ojo-cuenta { margin: 18px 0; padding: 14px 16px; background: #fff; border: 2px solid var(--negro); border-top: 8px solid var(--naranja); font-size: 15.5px; line-height: 1.5; }
+.ojo-cuenta[hidden] { display: none; }
+.ojo-cuenta p { margin: 0 0 10px; } .ojo-cuenta p:last-child { margin: 0; }
+.ojo-cuenta ul { margin: 0 0 10px; padding-left: 20px; } .ojo-cuenta li { margin-bottom: 8px; }
+
+/* botón «Muestra más» de las preguntas */
+.mas-preguntas { margin-top: 20px; }
+.mas-preguntas[hidden] { display: none; }
+
+/* aviso de la guía de pago */
+.aviso-guia { display: flex; gap: 16px 28px; align-items: center; justify-content: space-between; flex-wrap: wrap; border: 2px solid var(--negro); border-left: 10px solid var(--naranja); background: #fff; padding: 18px 20px; }
+.aviso-guia p { margin: 0; flex: 1 1 260px; font-size: 18px; line-height: 1.45; }
+
+/* gancho de la guía, justo después del resultado */
+.gancho-guia { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; background: #fff; color: var(--negro); border: 2px solid var(--negro); border-left: 8px solid var(--naranja); padding: 14px 16px; margin: 16px 0; }
+.gancho-guia p { margin: 0; flex: 1 1 200px; font-size: 16px; line-height: 1.4; }
+.gancho-guia .btn { box-shadow: 3px 3px 0 var(--negro); }
+.gancho-guia p { font-size: 18px; }
+.gancho-guia p b { display: block; font-size: 20px; }
+.gancho-guia small { flex: 1 0 100%; font-size: 13px; }
+.gancho-guia { color: #111; }
+#aviso-guia { margin: 24px clamp(18px, 3.5vw, 44px) 12px; color: #111; }
+/* provincia sin elegir: recuadro naranja justo debajo del trabajo */
+#caja-provincia.falta { border-left: 8px solid var(--naranja); background: #fff3e2; padding: 12px; }
+#frente { margin-top: 12px; }

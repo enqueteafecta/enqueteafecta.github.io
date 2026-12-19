@@ -1,0 +1,118 @@
+/* Estilos para los botones de «¿Qué te cambia a ti?». Se activa uno con la clase en <body>:
+   chips-1 bocadillo de cómic · chips-2 recorte de periódico · chips-3 etiqueta negra
+   chips-4 pegatina naranja · chips-5 titular subrayado */
+
+/* 1 · BOCADILLO DE CÓMIC */
+.chips-1 .chip {
+  position: relative; border-radius: 22px; padding: 12px 22px; margin-bottom: 10px;
+  background: #fff; box-shadow: 4px 4px 0 var(--negro);
+}
+.chips-1 .chip::after { /* piquito */
+  content: ""; position: absolute; left: 26px; bottom: -13px; width: 18px; height: 14px;
+  background: inherit; border: var(--borde); border-top: 0; border-right: 0;
+  transform: skewX(-30deg); clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+.chips-1 .chip:nth-child(even)::after { left: auto; right: 26px; transform: skewX(30deg) scaleX(-1); }
+.chips-1 .chip[aria-pressed="true"] { background: var(--naranja); }
+
+/* 2 · RECORTE DE PERIÓDICO (papel rasgado) */
+.chips-2 .chips { gap: 22px; }
+.chips-2 .chip {
+  position: relative; z-index: 0; border: 0; border-radius: 0; box-shadow: none; background: none;
+  font: 900 19px "Playfair Display", serif; padding: 14px 24px 12px;
+  filter: drop-shadow(0 0 1.5px var(--negro)) drop-shadow(4px 5px 0 rgba(17,17,17,.8));
+}
+.chips-2 .chip::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: #fffdf6 repeating-linear-gradient(0deg, transparent 0 6px, rgba(0,0,0,.05) 6px 7px);
+  clip-path: polygon(0 4%, 10% 0, 22% 5%, 35% 1%, 50% 4%, 63% 0, 78% 5%, 90% 1%, 100% 4%, 99% 50%, 100% 96%, 88% 100%, 74% 95%, 60% 100%, 46% 96%, 32% 100%, 18% 95%, 6% 100%, 0 96%, 1% 50%);
+}
+.chips-2 .chip:nth-child(odd) { rotate: -2deg; }
+.chips-2 .chip:nth-child(even) { rotate: 1.5deg; }
+.chips-2 .chip[aria-pressed="true"]::before { background: var(--naranja); }
+
+/* 3 · ETIQUETA NEGRA (como las del vídeo) */
+.chips-3 .chip {
+  border: 0; border-radius: 0; box-shadow: 4px 4px 0 var(--naranja);
+  background: var(--negro); color: #fff;
+  font: 900 15px var(--texto); letter-spacing: .1em; text-transform: uppercase;
+  padding: 13px 20px 13px 18px; border-left: 9px solid var(--naranja);
+}
+.chips-3 .chip[aria-pressed="true"] { background: var(--naranja); color: var(--negro); border-left-color: var(--negro); box-shadow: 4px 4px 0 var(--negro); }
+
+/* 4 · PEGATINA NARANJA (borde blanco de pegatina y sombra) */
+.chips-4 .chip {
+  border: 0; border-radius: 14px; background: var(--naranja); color: var(--negro);
+  font: 900 17px var(--texto); padding: 13px 22px;
+  box-shadow: 0 0 0 5px #fff, 0 0 0 7px var(--negro), 6px 7px 0 4px rgba(17,17,17,.85);
+  margin: 6px;
+}
+.chips-4 .chip:nth-child(3n+1) { rotate: -2deg; }
+.chips-4 .chip:nth-child(3n+2) { rotate: 1.5deg; }
+.chips-4 .chip[aria-pressed="true"] { background: var(--negro); color: #fff; }
+
+/* 5 · TITULAR SUBRAYADO (texto de periódico, se subraya en naranja) */
+.chips-5 .chips { gap: 6px 4px; max-width: 1040px; margin: 0 auto; padding: 14px 20px; background: var(--papel); border-top: 4px double var(--negro); border-bottom: 4px double var(--negro); box-shadow: 0 6px 0 -2px rgba(17,17,17,.15); }
+.chips-5 .chip {
+  border: 0; border-radius: 0; box-shadow: none; background: none;
+  font: 900 26px "Playfair Display", serif; padding: 2px 6px;
+}
+.chips-5 .chip:not(:last-child)::after { content: "■"; color: var(--naranja); font-size: 13px; margin-left: 14px; vertical-align: middle; }
+.chips-5 .chip span, .chips-5 .chip { text-decoration: none; }
+.chips-5 .chip:hover b, .chips-5 .chip[aria-pressed="true"] b { background: linear-gradient(transparent 55%, var(--naranja) 55%, var(--naranja) 92%, transparent 92%); }
+.chips-5-viejo {
+  background: linear-gradient(transparent 55%, var(--naranja) 55%, var(--naranja) 92%, transparent 92%) no-repeat;
+  background-position: 22px 0; background-size: calc(100% - 22px) 100%;
+}
+.chips-5 .chip:first-child:hover, .chips-5 .chip:first-child[aria-pressed="true"] { background-position: 0 0; background-size: 100% 100%; }
+
+/* ===== Versiones del 5 (titular subrayado) ===== */
+/* base común: los casos son texto de periódico; el elegido se subraya en naranja pegado a las letras */
+.chips-6 .chip, .chips-7 .chip, .chips-8 .chip, .chips-9 .chip {
+  border: 0; border-radius: 0; box-shadow: none; background: none; color: inherit;
+  font: 900 26px "Playfair Display", serif; padding: 2px 4px;
+}
+.chips-7 .chip:hover b, .chips-7 .chip[aria-pressed="true"] b,
+.chips-8 .chip:hover b, .chips-8 .chip[aria-pressed="true"] b {
+  background: linear-gradient(transparent 55%, var(--naranja) 55%, var(--naranja) 92%, transparent 92%);
+}
+
+/* 6 · tira negra: letra blanca, el elegido subrayado en naranja */
+.chips-6 .chips { gap: 8px 6px; max-width: 1060px; margin: 0 auto; padding: 16px 24px; background: var(--negro); color: #fff;
+  border-top: 3px solid var(--naranja); border-bottom: 3px solid var(--naranja); box-shadow: 6px 6px 0 rgba(17,17,17,.25); }
+.chips-6 .chip:not(:last-child)::after { content: "■"; color: var(--naranja); font-size: 13px; margin-left: 14px; vertical-align: middle; background: var(--negro); }
+.chips-6 .chip[aria-pressed="true"], .chips-6 .chip:hover { background: none; }
+.chips-6 .chip[aria-pressed="true"] b, .chips-6 .chip:hover b { color: #fff; background: linear-gradient(transparent 58%, var(--naranja) 58%, var(--naranja) 92%, transparent 92%); }
+
+/* 7 · tira de periódico inclinada (como la cinta de arriba) */
+.chips-7 .chips { gap: 8px 6px; max-width: 1080px; margin: 0 auto; padding: 16px 26px 13px; rotate: -1.3deg;
+  background: var(--papel) repeating-linear-gradient(0deg, transparent 0 7px, rgba(0,0,0,.035) 7px 8px);
+  border-top: 2px solid var(--negro); border-bottom: 2px solid var(--negro); box-shadow: 0 6px 0 rgba(0,0,0,.22); }
+.chips-7 .chip { font-style: italic; }
+.chips-7 .chip:not(:last-child)::after { content: "■"; color: var(--naranja); font: normal 13px var(--texto); margin-left: 14px; vertical-align: middle; }
+@media (max-width: 600px) {
+  .chips-7 .chips { padding: 12px 10px 10px; gap: 4px 2px; }
+  .chips-7 .chip { font-size: 19px; }
+  .chips-7 .chip:not(:last-child)::after { font-size: 10px; margin-left: 8px; }
+}
+
+/* 8 · sumario de periódico: rejilla con números naranjas, como un índice */
+.chips-8 .chips { display: grid; grid-template-columns: repeat(3, auto); justify-content: center; gap: 4px 40px;
+  max-width: 1000px; margin: 0 auto; padding: 18px 30px; background: var(--papel);
+  border: 2px solid var(--negro); outline: 2px solid var(--negro); outline-offset: 5px; }
+.chips-8 .chip { display: flex; align-items: baseline; gap: 12px; text-align: left; font-size: 24px; padding: 6px 2px; border-bottom: 1px dotted rgba(17,17,17,.35); }
+.chips-8 .chip::before { content: counter(caso, decimal-leading-zero); counter-increment: caso; font: 900 14px var(--texto); color: var(--naranja); }
+.chips-8 .chips { counter-reset: caso; }
+@media (max-width: 820px) { .chips-8 .chips { grid-template-columns: 1fr; } }
+
+/* 9 · recortes grises de periódico, el elegido con rotulador naranja */
+.chips-9 .chips { gap: 14px; max-width: 1060px; margin: 0 auto; }
+.chips-9 .chip { font-size: 24px; padding: 10px 18px 8px; position: relative; z-index: 0;
+  filter: drop-shadow(3px 4px 0 rgba(17,17,17,.7)); }
+.chips-9 .chip::before { content: ""; position: absolute; inset: 0; z-index: -1;
+  background: #dcd6cc radial-gradient(rgba(17,17,17,.12) 1px, transparent 1.2px) 0 0 / 4px 4px;
+  clip-path: polygon(0 6%, 12% 0, 30% 5%, 48% 0, 66% 6%, 84% 0, 100% 5%, 98% 50%, 100% 95%, 82% 100%, 64% 94%, 46% 100%, 28% 95%, 10% 100%, 0 94%, 2% 50%); }
+.chips-9 .chip:nth-child(odd) { rotate: -1.5deg; }
+.chips-9 .chip:nth-child(even) { rotate: 1.2deg; }
+.chips-9 .chip:hover, .chips-9 .chip[aria-pressed="true"] { background: none; }
+.chips-9 .chip:hover b, .chips-9 .chip[aria-pressed="true"] b { background: linear-gradient(transparent 55%, var(--naranja) 55%, var(--naranja) 92%, transparent 92%); }
