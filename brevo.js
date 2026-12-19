@@ -1,11 +1,11 @@
 // Manda los cuadros de correo («No encuentro mi trabajo» y resumen del domingo) a su lista de Brevo.
 // ★ PUBLICO: false = los cuadros solo se ven en este ordenador. Antes de poner true, seguir _revisar/ACTIVAR_AVISOS.txt.
-const PUBLICO = false;
+const PUBLICO = true;
 const seVen = PUBLICO || location.hostname === "localhost";
 // todo lo del resumen del domingo (cuadros y «La semana en 2 minutos» del menú) sale o se esconde a la vez
 document.querySelectorAll("[data-domingo]").forEach((e) => { e.hidden = !seVen; });
 // ★ GUIAS: false = «Guías» no sale en el menú ni en «Estoy de baja», salvo en este ordenador. Ponerlo en true solo con los pasos de _revisar/REGALAR_GUIA.txt hechos.
-const GUIAS = false;
+const GUIAS = true;
 document.querySelectorAll("[data-guias]").forEach((e) => { e.hidden = !(GUIAS || location.hostname === "localhost"); });
 const FORMULARIO = {
   // «No encuentro mi trabajo» (lista «Trabajos que faltan»): Brevo avisa al correo de convenios

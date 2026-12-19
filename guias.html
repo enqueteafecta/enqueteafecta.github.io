@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guías · ¿En qué te afecta?</title>
+<meta name="description" content="Guías fáciles para revisar tu nómina y tus papeles, paso a paso.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="guias.css">
+</head>
+<body>
+<header class="barra">
+  <a class="marca" href="index.html" aria-label="¿En qué te afecta?: ir al inicio">
+    <img src="img/logo.png" alt="">
+    <span>¿En Qué Te Afecta?</span>
+  </a>
+  <nav aria-label="Secciones">
+    <a href="index.html#ultimo">Noticias</a>
+    <a href="index.html#tucaso">Tu caso</a>
+    <a href="baja.html">Estoy de baja</a>
+    <a href="guias.html" aria-current="page" data-guias hidden>Guías</a>
+    <a href="index.html#correo" data-domingo hidden>La semana en 2 minutos</a>
+  </nav>
+  <a class="btn btn-negro btn-peq" href="https://www.tiktok.com/@enqueteafecta.tv" target="_blank" rel="noopener">Síguenos</a>
+</header>
+
+<main>
+  <section class="bloque guias-ini">
+    <h1>Nuestras <mark>guías</mark></h1>
+    <p>Son cuadernos en PDF para hacer algo paso a paso, con tus números. <b>Son gratis.</b></p>
+
+    <article class="guia" id="nomina-de-baja">
+      <img src="img/guias/baja-portada.jpg?2" width="620" height="880" alt="Portada de la guía «¿Te han pagado toda la baja?»">
+      <div>
+        <h2>¿Te han pagado <mark>toda la baja</mark>?</h2>
+        <p>Estás de baja y no sabes si te han pagado bien. Con esta guía coges tu nómina, haces 6 pasos y lo compruebas tú.</p>
+        <ul>
+          <li>Te dice <b>qué número mirar</b> en la nómina y de qué mes.</li>
+          <li>Tiene <b>hojas para hacer tu cuenta</b>, con un ejemplo ya hecho.</li>
+          <li>Trae <b>5 mensajes escritos</b> para tu empresa y la mutua. Solo cambias tus datos.</li>
+          <li>Explica <b>cuántos días tienes</b> si te dan el alta y sigues mal.</li>
+          <li>Dice <b>de qué ley sale cada regla</b>, con su enlace.</li>
+        </ul>
+      </div>
+      <div class="no-vale"><p class="antes">Antes de pedirla, mira esto.</p><h3>No vale para:</h3><ul><li>funcionarios con MUFACE</li> <li>autónomos</li> <li>empleados de hogar</li> <li>trabajadores del campo</li> <li>trabajadores del mar o de las minas de carbón</li> <li>artistas</li> <li>quien trabaja para un ayuntamiento u otra administración</li></ul><p>Tienen otras reglas. Si es tu caso, <b>esta guía no te sirve</b>.</p></div>
+      <div class="compra" id="pedir">
+        <div class="banda-oferta"><b>Gratis</b> <span class="sube">Solo dejas <em>tu correo</em></span></div>
+        <div class="pedir-txt">
+          <h3>Llévatela así de fácil</h3>
+          <ol><li>Escribe tu correo.</li> <li>Te llega un mensaje. Pulsa su botón.</li> <li>Se abre la guía y la descargas.</li></ol>
+        </div>
+        <form id="form-guia">
+          <input type="email" name="email" required autocomplete="email" placeholder="tu@email.com" aria-label="Tu email">
+          <button class="btn btn-naranja" type="submit">Quiero la guía</button>
+        </form>
+        <p class="letra-peq msg" id="guia-msg" role="status">Te llega también el resumen del domingo. Te borras cuando quieras. <a href="privacidad.html#domingo">Qué hacemos con tus datos</a></p>
+        <p class="letra-peq">PDF de 19 páginas. Se lee en el móvil y se puede imprimir. Revisada el 19 de diciembre de 2026.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="bloque">
+    <h2>Mírala <mark>por dentro</mark></h2>
+    <div class="muestras">
+      <figure><img src="img/guias/baja-muestra-04.jpg?3" width="620" height="880" loading="lazy" alt="Página 4: se ve el título y el resto está borroso"><figcaption>Página 4. Te enseña qué número buscar.</figcaption></figure>
+      <figure><img src="img/guias/baja-muestra-08.jpg?3" width="620" height="880" loading="lazy" alt="Página 8: se ve la cuenta del ejemplo y el resto está borroso"><figcaption>Página 8. El ejemplo hecho, y debajo haces tu cuenta.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="bloque">
+    <h2>¿La <mark>necesito</mark>?</h2>
+    <div class="libre">
+      <div><h3>Con la calculadora te basta si quieres…</h3><ul><li>saber más o menos cuánto vas a cobrar;</li> <li>entender cómo funciona una baja;</li> <li>saber qué hacer si no te han pagado nada.</li></ul><p><a class="btn btn-peq" href="baja.html">Ir a «Estoy de baja»</a></p></div>
+      <div><h3>La guía es para ti si quieres…</h3><ul><li>comprobar tu nómina línea a línea;</li> <li>tener tu cuenta escrita para enseñarla;</li> <li>pedir lo que falta y no sabes cómo escribirlo.</li></ul></div>
+    </div>
+  </section>
+
+  <section class="bloque guias-dudas">
+    <h2>Otras <mark>dudas</mark></h2>
+    <details><summary>¿De verdad es gratis?</summary><p>Sí. No te pedimos tarjeta ni te cobramos nada. Solo tu correo, para mandarte el resumen del domingo. Te puedes borrar cuando quieras.</p></details>
+    <details><summary>¿Vale para cualquier persona?</summary><p>No. Vale si trabajas para una empresa. Da igual el oficio. Pero mira antes la lista <b>«No vale para»</b>, arriba del todo: esas personas tienen otras reglas.</p></details>
+    <details><summary>¿Me asegura que voy a cobrar más?</summary><p>No. Te ayuda a ver si la cuenta está bien. Puede que lo esté y no te deban nada.</p></details>
+    <details><summary>¿Sustituye a un abogado?</summary><p>No. Es información general. Si vas a reclamar, pide que alguien mire tu caso: tu sindicato, un graduado social o un abogado laboralista.</p></details>
+    <details><summary>¿Viene lo que paga mi convenio?</summary><p>No. Hay muchos convenios y cada uno es distinto. La guía te enseña qué buscar en el tuyo y cómo sumarlo. En <a href="baja.html#miconvenio">«Estoy de baja»</a> te contamos cómo encontrarlo.</p></details>
+  </section>
+</main>
+
+<footer class="pie">
+  <p><a href="index.html">← Volver a las noticias</a></p>
+  <p><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a></p>
+  <p>¿En qué te afecta? · Hecho en España · Sin bandos y con fuentes</p>
+</footer>
+<script src="menu.js"></script>
+<script src="brevo.js"></script>
+<script>conectarBrevo(document.getElementById("form-guia"), FORMULARIO.domingo, document.getElementById("guia-msg"));</script>
+</body>
+</html>
