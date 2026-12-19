@@ -1,5 +1,43 @@
 window.VIDEOS = [
  {
+  "id": "DhF6-Kslap7",
+  "fecha": "18 DIC",
+  "iso": "2026-12-18",
+  "titulo": "El Parlamento Europeo ha imaginado la Europa de 2040",
+  "tipo": "noticia",
+  "casos": [],
+  "tags": [
+   "#parlamentoeuropeo",
+   "#unioneuropea",
+   "#fondoseuropeos",
+   "#enqueteafecta"
+  ],
+  "texto": "Seguro que no lo sabías: el Parlamento Europeo ha imaginado la Europa de 2040 🇪🇺\n📄 Son 31 páginas de su servicio de estudios, publicadas por el diario Politico.\n🤹 En el futuro de los «malabares», EE. UU. deja la OTAN y Rusia controla media Ucrania.\n💶 El presupuesto común, a la mitad: adiós a los fondos de cohesión (España tiene unos 37.000 millones de 2021 a 2027).\n🚜 Y las ayudas al campo pasan a cada país (hoy llegan más de 4.800 millones al año).\n⚠️ No son predicciones: es uno de cuatro futuros, y el Parlamento no prefiere ninguno.\nEnvíaselo a quien dice que lo que pasa en Bruselas no le toca 👇",
+  "fuentes": "",
+  "img": "img/ig/DhF6-Kslap7.jpg",
+  "enlace": "https://www.instagram.com/reel/DhF6-Kslap7/"
+ },
+ {
+  "id": "DhFEMR6T7Oq",
+  "fecha": "18 DIC",
+  "iso": "2026-12-18",
+  "titulo": "Un mes de baja: de 1.500 € pasas a cobrar 885 €",
+  "tipo": "duda",
+  "casos": [
+   "trabajo"
+  ],
+  "tags": [
+   "#bajamedica",
+   "#incapacidadtemporal",
+   "#nomina",
+   "#enqueteafecta"
+  ],
+  "texto": "Un mes de baja por enfermedad, y de 1.500 € pasas a cobrar 885 € 🤒\n🗓️ Por enfermedad: días 1 a 3 sin cobrar (salvo convenio), del 4 al 20 el 60 % de tu base y desde el 21 el 75 %.\n🏢 Del día 4 al 15 paga tu empresa; desde el 16, la Seguridad Social o la mutua.\n🦺 Accidente de trabajo: el día del accidente, sueldo entero; desde el siguiente, el 75 %, sin días a cero y sin mínimo cotizado.\n🏥 Estar ingresado 3 o 4 días no cambia la cuenta: cuentan los días de baja (aunque algunos convenios pagan el 100 %).\n📩 Te llega en tu nómina de siempre: lo adelanta tu empresa (pago delegado).\nEnvíaselo a quien tenga una operación a la vista o esté de baja ahora mismo 👇",
+  "fuentes": "",
+  "img": "img/ig/DhFEMR6T7Oq.jpg",
+  "enlace": "https://www.instagram.com/reel/DhFEMR6T7Oq/"
+ },
+ {
   "id": "DhEAKfBgUNu",
   "fecha": "17 DIC",
   "iso": "2026-12-17",
