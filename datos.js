@@ -1,5 +1,41 @@
 window.VIDEOS = [
  {
+  "id": "DhIgD0Ah9Yi",
+  "fecha": "19 DIC",
+  "iso": "2026-12-19",
+  "titulo": "¿Por qué investigan a Alvise? Detienen a tres empresarios donantes de su partido",
+  "tipo": "noticia",
+  "casos": [],
+  "tags": [
+   "#alvise",
+   "#salf",
+   "#supremo",
+   "#enqueteafecta"
+  ],
+  "texto": "¿Por qué investigan a Alvise? La policía acaba de detener a tres empresarios por la financiación de su partido 🚓\n💶 Son donantes de Se Acabó La Fiesta y ya están libres, a la espera de que los cite el juez.\n📂 Según la policía, al partido pudieron llegar más de 180.000 € de forma irregular.\n💼 Todo empezó con 100.000 € en efectivo de un empresario de criptomonedas antes de las europeas: Alvise reconoce que los recibió, pero niega que fueran para la campaña.\n⚖️ Lo investiga el Supremo, y el Parlamento Europeo le quitó la inmunidad en mayo.\n🧾 Por ley, una persona puede dar a un partido como mucho 50.000 € al año, y nunca de forma anónima.\nOjo: que te investiguen no significa que te condenen.",
+  "fuentes": "",
+  "img": "img/ig/DhIgD0Ah9Yi.jpg",
+  "enlace": "https://www.instagram.com/reel/DhIgD0Ah9Yi/"
+ },
+ {
+  "id": "DhHsP6SizsN",
+  "fecha": "19 DIC",
+  "iso": "2026-12-19",
+  "titulo": "¿Hay huelga de trenes y aviones estas Navidades? Día a día",
+  "tipo": "noticia",
+  "casos": [],
+  "tags": [
+   "#huelga",
+   "#navidad",
+   "#elprat",
+   "#enqueteafecta"
+  ],
+  "texto": "¿Al final hay huelga de trenes y aviones estas Navidades? Te lo digo día a día 🎄\n🚆 Trenes: ninguna huelga convocada para estas fiestas.\n✈️ El Prat: sigue la huelga en los controles de seguridad hasta el 7 de enero, con mínimos del 90 %.\n🚌 23 y 24: la de autobuses y camiones, desconvocada.\n🇵🇹 27 y 28: paran en Portugal los de tierra de Ryanair; del 30 al 3 de enero, los tripulantes de easyJet en Lisboa y Oporto.\n❓ En el aire: la indefinida de autobuses y camiones desde el 15 de enero, aún sin ratificar.\n🧳 Si te cancelan un vuelo, te tienen que devolver el dinero o llevarte en otro.\nEnvíaselo a quien vuelve a casa por Navidad 👇",
+  "fuentes": "",
+  "img": "img/ig/DhHsP6SizsN.jpg",
+  "enlace": "https://www.instagram.com/reel/DhHsP6SizsN/"
+ },
+ {
   "id": "DhF6-Kslap7",
   "fecha": "18 DIC",
   "iso": "2026-12-18",
