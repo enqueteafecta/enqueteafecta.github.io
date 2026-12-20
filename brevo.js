@@ -31,7 +31,7 @@ function conectarBrevo(f, url, msg, masDatos = () => ({})) {
     try {
       await mandarBrevo(url, campos);
       // Brevo contesta «bien» aunque el correo esté mal escrito: por eso se pide que lo mire
-      msg.innerHTML = "<b>Ya está enviado. Ahora te falta un paso:</b> abre tu correo y pulsa el botón del mensaje que te llega. " + (f.id === "form-guia" ? "Al pulsarlo se abre tu guía." : "Si no lo pulsas, no te apuntamos.") + "<br>¿No llega? Mira en spam, o comprueba aquí que has escrito bien tu correo.";
+      msg.innerHTML = "<b>Ya está enviado. Ahora te falta un paso:</b> abre tu correo y pulsa el botón del mensaje que te llega. " + (f.id === "form-guia" ? "Se llama «Tu guía gratis». Al pulsarlo se abre tu guía." : url === FORMULARIO.domingo ? "Se llama «Tu guía gratis», porque te regalamos una guía. Ese botón también te apunta al resumen. Si no lo pulsas, no te apuntamos." : "Si no lo pulsas, no te apuntamos.") + "<br>¿No llega? Mira en spam, o comprueba aquí que has escrito bien tu correo.";
       msg.classList.add("hecho"); boton.textContent = "Enviado ✓"; // apagado: que no se mande varias veces
     } catch { msg.textContent = "No ha funcionado. Prueba otra vez dentro de un rato."; listo(); }
   });
