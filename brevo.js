@@ -10,7 +10,9 @@ document.querySelectorAll("[data-guias]").forEach((e) => { e.hidden = !(GUIAS ||
 const FORMULARIO = {
   // «No encuentro mi trabajo» (lista «Trabajos que faltan»): Brevo avisa al correo de convenios
   trabajos: "https://3fc13666.sibforms.com/serve/MUIFAD09swrYmp0OHhaZ_SRhqe9RTfUgQymW_W_X7F8-2cfiEcl7IMIcOXLCqSM7cxlhxGDAMcnzTS88kIWR1JK5QRVY4J25PzMVBO-oRbtRsj9sBq7Wjz8xyCcmgOQOUZLFPImfETG8oGtu2MVPVz9oC0itX0sK6C3GP5yG7dY1W4cAem4jIzkPNLtWSwe2E8e2QZu2RNcnRRBw_g==",
-  domingo: "https://3fc13666.sibforms.com/serve/MUIFANiSBx4bnqfMr_KEqXJInNKBu1zsEZyitgoiBbZMoNCgNrcFVYMaguODutx9FrDpWkYHjcPWrW6YE1ATBJiJ_7PKiNdlqQGKvG91skad9c8HQjjgBic-0etwptA7FakrtLHijyXJcwiScLOl-eqv8BpsKsw24lL2-dee7ARCzX2GzGzPVqL2vz5iYbGv41YgMCSrdPt_hKWd3g==",
+  // Guía y resumen apuntan a la misma lista, pero cada uno manda su propio correo: plantilla 6 (guía) y 8 (resumen)
+  domingo: "https://3fc13666.sibforms.com/serve/MUIFAHqUH2TmrHGmaijbOlFpue4tP64rE0Fx6i_fMONpbyLqI8ontlxXLMOG-J-86rU7fcnABjYurkB1rwU4ZZjpO3PIltzEKS-6q1lZXaIf4sbm35i8MD2xeLFjMtbLz-1rz9Ltg7Unpz9z6FOH8nIKkIwAxsGxGNdVUoinXcGAfU5p00mDO5PSxNzqKbbvAsIU0cgXdYXPK_Lxyg==",
+  guia: "https://3fc13666.sibforms.com/serve/MUIFANiSBx4bnqfMr_KEqXJInNKBu1zsEZyitgoiBbZMoNCgNrcFVYMaguODutx9FrDpWkYHjcPWrW6YE1ATBJiJ_7PKiNdlqQGKvG91skad9c8HQjjgBic-0etwptA7FakrtLHijyXJcwiScLOl-eqv8BpsKsw24lL2-dee7ARCzX2GzGzPVqL2vz5iYbGv41YgMCSrdPt_hKWd3g==",
 };
 // Manda unos campos a un formulario de Brevo. Falla (throw) si no llega.
 async function mandarBrevo(url, campos) {
@@ -31,7 +33,7 @@ function conectarBrevo(f, url, msg, masDatos = () => ({})) {
     try {
       await mandarBrevo(url, campos);
       // Brevo contesta «bien» aunque el correo esté mal escrito: por eso se pide que lo mire
-      msg.innerHTML = "<b>Ya está enviado. Ahora te falta un paso:</b> abre tu correo y pulsa el botón del mensaje que te llega. " + (f.id === "form-guia" ? "Se llama «Tu guía gratis». Al pulsarlo se abre tu guía." : url === FORMULARIO.domingo ? "Se llama «Tu guía gratis», porque te regalamos una guía. Ese botón también te apunta al resumen. Si no lo pulsas, no te apuntamos." : "Si no lo pulsas, no te apuntamos.") + "<br>¿No llega? Mira en spam, o comprueba aquí que has escrito bien tu correo.";
+      msg.innerHTML = "<b>Ya está enviado. Ahora te falta un paso:</b> abre tu correo y pulsa el botón del mensaje que te llega. " + (f.id === "form-guia" ? "Se llama «Tu guía gratis». Al pulsarlo se abre tu guía." : "Si no lo pulsas, no te apuntamos.") + "<br>¿No llega? Mira en spam, o comprueba aquí que has escrito bien tu correo.";
       msg.classList.add("hecho"); boton.textContent = "Enviado ✓"; // apagado: que no se mande varias veces
     } catch { msg.textContent = "No ha funcionado. Prueba otra vez dentro de un rato."; listo(); }
   });
