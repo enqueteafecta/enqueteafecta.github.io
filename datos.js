@@ -1,5 +1,63 @@
 window.VIDEOS = [
  {
+  "id": "DhLH7bztl_A",
+  "fecha": "20 DIC",
+  "iso": "2026-12-20",
+  "titulo": "Caso Kitchen: 12 años y 3 meses de cárcel para Fernández Díaz; la sentencia no es firme",
+  "tipo": "noticia",
+  "casos": [],
+  "tags": [
+   "#casokitchen",
+   "#audiencianacional",
+   "#fondosreservados",
+   "#enqueteafecta"
+  ],
+  "texto": "12 años y 3 meses de cárcel para el exministro Fernández Díaz ⚖️\n🕵️ Kitchen fue el espionaje a Bárcenas, extesorero del PP, de 2013 a 2015.\n💶 Al chófer de Bárcenas le pagaban 2.000 € al mes de fondos reservados.\n🧾 Según la sentencia, se malversaron casi 58.000 € de dinero público.\n⏳ No es firme: las defensas van a recurrir.\nEnvíaselo a quien todavía no sabe qué era eso de la Kitchen 👇",
+  "fuentes": "",
+  "img": "img/ig/DhLH7bztl_A.jpg",
+  "enlace": "https://www.instagram.com/reel/DhLH7bztl_A/"
+ },
+ {
+  "id": "DhKikxIOSdM",
+  "fecha": "20 DIC",
+  "iso": "2026-12-20",
+  "titulo": "Cómo ver tus puntos del carné y tus multas en el móvil con la app miDGT",
+  "tipo": "duda",
+  "casos": [
+   "coche"
+  ],
+  "tags": [
+   "#dgt",
+   "#carnedeconducir",
+   "#multas",
+   "#enqueteafecta"
+  ],
+  "texto": "Tus puntos del carné y tus multas, en el móvil\n\nEn dos minutos y desde el móvil sabes cuántos puntos te quedan antes de coger el coche en Navidad 🚗\n📲 Paso 1: bájate miDGT, la app oficial de Tráfico. Es gratis.\n🔑 Paso 2: entra con Cl@ve, con tu DNI electrónico o con un certificado.\n🪪 Paso 3: en tu carné digital ves tu saldo de puntos.\n🧾 Paso 4: en «Mis multas» salen las pendientes y las pagas desde ahí.\n☎️ Sin app, llama al 060: te dicen tus puntos gratis.\n💶 Si pagas una multa en 20 días, pagas la mitad, pero ya no puedes recurrir.\n📵 Coger el móvil con la mano al volante te quita 6 puntos.\nEnvíaselo a quien te lleva en coche estas Navidades 👇",
+  "fuentes": "",
+  "img": "img/ig/DhKikxIOSdM.jpg",
+  "enlace": "https://www.instagram.com/reel/DhKikxIOSdM/"
+ },
+ {
+  "id": "DhKRAAyhZ1j",
+  "fecha": "20 DIC",
+  "iso": "2026-12-20",
+  "titulo": "Ayuda por hijos: en 2027 sube el límite de ingresos para poder cobrarla",
+  "tipo": "noticia",
+  "casos": [
+   "hijos"
+  ],
+  "tags": [
+   "#ayudaporhijos",
+   "#ingresominimovital",
+   "#capi",
+   "#enqueteafecta"
+  ],
+  "texto": "¿Te dijeron que no a la ayuda por hijos? En 2027, a lo mejor te dicen que sí 👶\n💶 Es el Complemento de Ayuda para la Infancia: 115 € al mes por hijo menor de 3 años, 80,50 € de 3 a 6 y 57,50 € de 6 a 18.\n📈 El Gobierno ha aprobado subir el Ingreso Mínimo Vital un 14,1 %, y el límite de ingresos para cobrar esta ayuda sube con él.\n👨‍👩‍👧‍👦 Dos adultos y dos hijos: de unos 50.000 € al año a unos 57.000 € (cálculo nuestro).\n✅ No hace falta cobrar el Ingreso Mínimo Vital: se pide a la Seguridad Social y no paga IRPF.\nEnvíaselo a ese amigo con hijos que cree que esta ayuda no es para él 👇",
+  "fuentes": "",
+  "img": "img/ig/DhKRAAyhZ1j.jpg",
+  "enlace": "https://www.instagram.com/reel/DhKRAAyhZ1j/"
+ },
+ {
   "id": "DhIgD0Ah9Yi",
   "fecha": "19 DIC",
   "iso": "2026-12-19",
