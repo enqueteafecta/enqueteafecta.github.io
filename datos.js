@@ -1,5 +1,45 @@
 window.VIDEOS = [
  {
+  "id": "DhNHQ4uig-o",
+  "fecha": "21 DIC",
+  "iso": "2026-12-21",
+  "titulo": "Alerta por lluvias y no puedes ir al trabajo: el permiso pagado de hasta 4 días",
+  "tipo": "duda",
+  "casos": [
+   "trabajo"
+  ],
+  "tags": [
+   "#dana",
+   "#alertalluvias",
+   "#derechoslaborales",
+   "#enqueteafecta"
+  ],
+  "texto": "Con alerta por lluvias: hasta 4 días en casa cobrando\n\nSi hay alerta y no puedes llegar al trabajo, la ley te deja quedarte en casa cobrando 🌧️\n📅 Es un permiso pagado de hasta 4 días, en el Estatuto de los Trabajadores (art. 37.3 g).\n🚧 Vale si las autoridades piden no moverse, limitan el paso o lo prohíben, o si hay un riesgo grave e inminente.\n⚠️ No basta con cualquier aviso: tiene que pasar una de esas dos cosas.\n📲 Avisas a tu empresa, lo justificas y cobras el día entero.\n💻 Si tu trabajo se puede hacer desde casa, te pueden pedir que teletrabajes.\n🚪 Y si ya estás trabajando y hay un peligro grave, puedes parar y salir.",
+  "fuentes": "",
+  "img": "img/ig/DhNHQ4uig-o.jpg",
+  "enlace": "https://www.instagram.com/reel/DhNHQ4uig-o/"
+ },
+ {
+  "id": "DhNAZ_pBpQz",
+  "fecha": "21 DIC",
+  "iso": "2026-12-21",
+  "titulo": "¿Cuánto cobras de baja? Cómo calcularlo gratis en la web",
+  "tipo": "duda",
+  "casos": [
+   "trabajo"
+  ],
+  "tags": [
+   "#baja",
+   "#nomina",
+   "#derechoslaborales",
+   "#enqueteafecta"
+  ],
+  "texto": "¿Cuánto cobras de baja? Calcúlalo gratis\n\nMucha gente me lo ha preguntado en los comentarios, así que aquí lo tenéis 🧮\n🌐 Entra en enqueteafecta.com o en el link de mi perfil y pulsa «Calcular mi baja».\n✍️ Rellenas para quién trabajas, qué te ha pasado, lo que ganas, los días y tu trabajo.\n💶 Ejemplo: con 1.500 € al mes y un mes de baja por enfermedad, unos 885 €.\n📅 Por enfermedad, los 3 primeros días la ley no te da nada; del 4 al 20, 6 de cada 10 euros, y desde el 21, 7,50.\n📄 Tu convenio puede darte más: en la web te enseñamos a mirarlo.\n🆓 Y hay una guía gratis para revisar tu nómina de la baja en 6 pasos.\nEnvíaselo a quien esté de baja ahora mismo 👇",
+  "fuentes": "",
+  "img": "img/ig/DhNAZ_pBpQz.jpg",
+  "enlace": "https://www.instagram.com/reel/DhNAZ_pBpQz/"
+ },
+ {
   "id": "DhLH7bztl_A",
   "fecha": "20 DIC",
   "iso": "2026-12-20",
