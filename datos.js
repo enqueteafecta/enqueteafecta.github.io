@@ -1,5 +1,45 @@
 window.VIDEOS = [
  {
+  "id": "DhQRkpLBEgY",
+  "fecha": "22 DIC",
+  "iso": "2026-12-22",
+  "titulo": "Cómo ver desde el móvil si tu empresa cotiza por las horas que trabajas",
+  "tipo": "duda",
+  "casos": [
+   "trabajo"
+  ],
+  "tags": [
+   "#vidalaboral",
+   "#horasextra",
+   "#seguridadsocial",
+   "#enqueteafecta"
+  ],
+  "texto": "En dos minutos, desde el móvil, ves si tu empresa te cotiza por las horas que trabajas de verdad 📲\n⏱️ Según la EPA, más del 40 % de las horas extra que se hacen cada semana no se pagan.\n📥 Paso 1: bájate Import@ss, la app de la Seguridad Social. Es gratis.\n🔑 Paso 2: entra con Cl@ve o con un mensaje al móvil.\n📄 Paso 3: en «Vida laboral e informes», pide el informe de tu vida laboral.\n🔍 Paso 4: busca la columna C.T.P. En blanco, jornada completa. Si pone 500, media jornada.\n💶 Si haces 40 horas y te cotizan 20, tu paro, tu baja y tu jubilación se calculan con las 20.\n🕘 Tu empresa tiene que apuntar a qué hora entras y sales cada día y guardarlo 4 años.\n📮 Si no cuadra, puedes avisar en el buzón de la Inspección de Trabajo, y tus datos quedan en secreto.\nEnvíaselo a ese compañero que hace más horas de las que firma 👇",
+  "fuentes": "",
+  "img": "img/ig/DhQRkpLBEgY.jpg",
+  "enlace": "https://www.instagram.com/reel/DhQRkpLBEgY/"
+ },
+ {
+  "id": "DhPsBNoBC-E",
+  "fecha": "22 DIC",
+  "iso": "2026-12-22",
+  "titulo": "Te dan el finiquito: qué puedes poner al lado de tu firma para poder reclamar",
+  "tipo": "duda",
+  "casos": [
+   "trabajo"
+  ],
+  "tags": [
+   "#finiquito",
+   "#despido",
+   "#derechoslaborales",
+   "#enqueteafecta"
+  ],
+  "texto": "Si te dan el finiquito, no firmes solo con tu nombre ✍️\n📝 Al lado de tu firma puedes poner «Recibí, no conforme».\n💶 Lo cobras igual y dejas abierta la puerta para reclamar.\n⚖️ Según el Supremo, un finiquito firmado puede valer como que ya está todo pagado (no siempre: por ejemplo, si te pagan menos de lo que marca la ley).\n🧑‍💼 Puedes pedir que esté delante un representante de los trabajadores.\n⏳ Para reclamar un despido tienes 20 días hábiles; si te deben dinero, 1 año.",
+  "fuentes": "",
+  "img": "img/ig/DhPsBNoBC-E.jpg",
+  "enlace": "https://www.instagram.com/reel/DhPsBNoBC-E/"
+ },
+ {
   "id": "DhNHQ4uig-o",
   "fecha": "21 DIC",
   "iso": "2026-12-21",
