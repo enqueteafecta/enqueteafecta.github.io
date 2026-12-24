@@ -1,5 +1,45 @@
 window.VIDEOS = [
  {
+  "id": "DhS6NSxJ4Gf",
+  "fecha": "23 DIC",
+  "iso": "2026-12-23",
+  "titulo": "Si te pagan tarde la nómina, te deben un 10 %",
+  "tipo": "duda",
+  "casos": [
+   "trabajo"
+  ],
+  "tags": [
+   "#nomina",
+   "#salario",
+   "#derechoslaborales",
+   "#enqueteafecta"
+  ],
+  "texto": "Si te pagan tarde la nómina, te deben un 10 %\n\nTu empresa no elige el día que cobras, y si te paga tarde te debe un 10 % más 📅\n📜 Lo dice el artículo 29 del Estatuto de los Trabajadores.\n🗓️ Se cobra en la fecha de tu convenio, de tu contrato o la de costumbre. Ninguna ley dice que sea el día 5.\n⏳ De una nómina a la siguiente no puede pasar más de un mes, y antes puedes pedir un adelanto de lo ya trabajado.\n💶 Si se retrasa, la ley pone un interés del 10 % de lo que te debe, sin que tengas que probar ningún daño.\n🚪 Si se retrasa más de 15 días una y otra vez, puedes irte con la indemnización del despido improcedente.\n⚖️ Para la empresa, pagar tarde una y otra vez es una falta muy grave.",
+  "fuentes": "",
+  "img": "img/ig/DhS6NSxJ4Gf.jpg",
+  "enlace": "https://www.instagram.com/reel/DhS6NSxJ4Gf/"
+ },
+ {
+  "id": "DhSQptAhGKb",
+  "fecha": "23 DIC",
+  "iso": "2026-12-23",
+  "titulo": "Un mes de baja por enfermedad: de 1.500 € pasas a cobrar 885 €",
+  "tipo": "duda",
+  "casos": [
+   "trabajo"
+  ],
+  "tags": [
+   "#bajamedica",
+   "#incapacidadtemporal",
+   "#nomina",
+   "#enqueteafecta"
+  ],
+  "texto": "Un mes de baja por enfermedad, y de 1.500 € pasas a cobrar 885 € 🤒\n🗓️ Por enfermedad: días 1 a 3 sin cobrar (salvo convenio), del 4 al 20 el 60 % de tu base y desde el 21 el 75 %.\n🏢 Del día 4 al 15 paga tu empresa; desde el 16, la Seguridad Social o la mutua.\n🦺 Accidente de trabajo: el día del accidente, sueldo entero; desde el siguiente, el 75 %, sin días a cero y sin mínimo cotizado.\n🏥 Estar ingresado 3 o 4 días no cambia la cuenta: cuentan los días de baja (aunque algunos convenios pagan el 100 %).\n📩 Te llega en tu nómina de siempre: lo adelanta tu empresa (pago delegado).\nEnvíaselo a quien tenga una operación a la vista o esté de baja ahora mismo 👇",
+  "fuentes": "",
+  "img": "img/ig/DhSQptAhGKb.jpg",
+  "enlace": "https://www.instagram.com/reel/DhSQptAhGKb/"
+ },
+ {
   "id": "DhQRkpLBEgY",
   "fecha": "22 DIC",
   "iso": "2026-12-22",
