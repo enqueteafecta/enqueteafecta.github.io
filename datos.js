@@ -1,5 +1,157 @@
 window.VIDEOS = [
  {
+  "id": "Dha9GQhKiiK",
+  "fecha": "26 DIC",
+  "iso": "2026-12-26",
+  "titulo": "Paquetes «ahorro»: 9 de 10 salen más baratos por kilo o litro; el champú, no",
+  "tipo": "duda",
+  "casos": [],
+  "tags": [
+   "#supermercado",
+   "#ahorro",
+   "#precioporkilo",
+   "#enqueteafecta"
+  ],
+  "texto": "9 de 10 paquetes «ahorro» ganan; el champú, no\n\nHe tapado diez paquetes «ahorro» y he mirado solo el precio por kilo 🛒\n🍫 El ColaCao «ahorro» sale a 9,46 € el kilo; el bote pequeño, a 12,91 €.\n🥛 La leche en pack de nueve, a 94 céntimos el litro; el brik suelto, a 1,12 €.\n💶 En euros: 3,45 € menos por kilo de cacao y 1,63 € menos por nueve litros de leche.\n🧴 El champú «ahorro» sale a 1,21 € los 100 ml; el bote normal de 625 ml, a 1,15 €.\n🏷️ El precio por kilo o por litro va por ley al lado del precio.\n📅 Precios de las webs de Alcampo y Eroski del 23 de diciembre.\nEnvíaselo a quien hace la compra en tu casa 👇",
+  "fuentes": "",
+  "img": "img/ig/Dha9GQhKiiK.jpg",
+  "enlace": "https://www.instagram.com/reel/Dha9GQhKiiK/"
+ },
+ {
+  "id": "DhakuBfB3fX",
+  "fecha": "26 DIC",
+  "iso": "2026-12-26",
+  "titulo": "Si recaes con lo mismo antes de 180 días, no pierdes otra vez los 3 primeros días",
+  "tipo": "duda",
+  "casos": [
+   "trabajo"
+  ],
+  "tags": [
+   "#bajalaboral",
+   "#recaida",
+   "#trabajo",
+   "#enqueteafecta"
+  ],
+  "texto": "Recaes con lo mismo en 180 días: no pierdes 3 días\n\nVuelves a caer malo a las pocas semanas. ¿Otra vez tres días sin cobrar? Depende 🤒\n✅ Con lo mismo y antes de 180 días desde el alta: es una recaída, la misma baja, y no te vuelven a quitar los tres días.\n📅 Con lo mismo, pero pasados 180 días: baja nueva, y los pierdes otra vez.\n🩺 Con otra enfermedad: también es una baja nueva, aunque hayan pasado tres semanas.\n💶 Con una base de 1.500 € al mes, esos tres días son unos 150 €. Es un cálculo nuestro.\n📈 Si la baja de antes pasó del día 21, en la recaída cobras ya el 75 %.\n📄 Si tu convenio paga los tres primeros días, no los pierdes en ningún caso.\nEnvíaselo a ese compañero que acaba de volver de una baja 👇",
+  "fuentes": "",
+  "img": "img/ig/DhakuBfB3fX.jpg",
+  "enlace": "https://www.instagram.com/reel/DhakuBfB3fX/"
+ },
+ {
+  "id": "DhZ_V7shbMk",
+  "fecha": "26 DIC",
+  "iso": "2026-12-26",
+  "titulo": "Adelantar 10.000 € de hipoteca: qué cambia si bajas la cuota o los años",
+  "tipo": "duda",
+  "casos": [
+   "casa"
+  ],
+  "tags": [
+   "#hipoteca",
+   "#amortizar",
+   "#ahorro",
+   "#enqueteafecta"
+  ],
+  "texto": "10.000 € a la hipoteca: 3.300 o 7.600 de ahorro\n\nSi metes dinero extra en la hipoteca y eliges pagar menos al mes, el banco se queda con más intereses 🏦\n🏠 Ejemplo: 150.000 € a 25 años al 3 %, unos 711 € al mes. Al quinto año adelantas 10.000 €.\n📉 Si bajas la cuota: pagas 656 € al mes y te ahorras unos 3.300 € de intereses.\n✂️ Si bajas los años: sigues en 711 €, acabas dos años antes y te ahorras más de 7.600 €.\n⚠️ Ojo: puede haber comisión, hasta un 0,25 % si es variable y hasta un 2 % si es fija.\n🧮 Las cifras son un cálculo de este ejemplo. Según tu contrato, baja la cuota o bajan los años.\nEnvíaselo a quien tenga hipoteca y esté pensando en adelantar dinero 👇",
+  "fuentes": "",
+  "img": "img/ig/DhZ_V7shbMk.jpg",
+  "enlace": "https://www.instagram.com/reel/DhZ_V7shbMk/"
+ },
+ {
+  "id": "DhYyGzbBhMU",
+  "fecha": "25 DIC",
+  "iso": "2026-12-25",
+  "titulo": "Efectivo en casa: qué dijo el BCE y cuánto aconsejan Países Bajos y Austria",
+  "tipo": "noticia",
+  "casos": [
+   "bulos"
+  ],
+  "tags": [
+   "#efectivo",
+   "#bce",
+   "#dgt",
+   "#enqueteafecta"
+  ],
+  "texto": "Efectivo en casa: Países Bajos aconseja 70 € por adulto\n\nNadie del Banco Central Europeo te ha pedido que saques tu dinero del banco 🏦\n🗣️ Lo que dijo Anneli Tuominen, que vigila a los bancos en el BCE: conviene tener algo de efectivo en casa por si hay una emergencia. No dio ninguna cifra.\n💶 En Países Bajos recomiendan 70 € por adulto y 30 € por niño, para tres días. Con dos adultos y un niño, 170 €. Es un cálculo nuestro.\n🇦🇹 En Austria, unos 100 € por persona: con tres en casa, 300 €.\n🚗 La app y la web de trámites de la DGT fallan desde el 21 de diciembre. Para multas o puntos: el 060 o la jefatura.\n📞 ¿Un mensaje raro de tu banco o de una multa? El 017 del INCIBE es gratis.",
+  "fuentes": "",
+  "img": "img/ig/DhYyGzbBhMU.jpg",
+  "enlace": "https://www.instagram.com/reel/DhYyGzbBhMU/"
+ },
+ {
+  "id": "DhYEGk0N5og",
+  "fecha": "25 DIC",
+  "iso": "2026-12-25",
+  "titulo": "Pagar con el móvil o con la tarjeta: qué número le llega a la tienda",
+  "tipo": "duda",
+  "casos": [],
+  "tags": [
+   "#pagomovil",
+   "#tarjetas",
+   "#seguridad",
+   "#enqueteafecta"
+  ],
+  "texto": "Pagar con el móvil es más seguro que con la tarjeta, y tu padre piensa justo lo contrario 📱\n💳 Con la tarjeta, al datáfono le llega tu número de verdad, el que llevas impreso.\n🔢 Con el móvil le llega otro número, que solo vale en ese móvil, y cada pago lleva un código de un solo uso.\n🔐 El móvil te pide la cara, la huella o el código; la tarjeta, por debajo de 50 €, suele pagar sin PIN.\n🏪 Si a una tienda le roban los datos, el número de tu móvil no les sirve en otro sitio.\n🏦 Hasta que avisas al banco, lo máximo que pagas tú son 50 €.",
+  "fuentes": "",
+  "img": "img/ig/DhYEGk0N5og.jpg",
+  "enlace": "https://www.instagram.com/reel/DhYEGk0N5og/"
+ },
+ {
+  "id": "DhXaT3qzzEz",
+  "fecha": "25 DIC",
+  "iso": "2026-12-25",
+  "titulo": "Cómo ver gratis el valor de referencia que Hacienda le pone a tu casa",
+  "tipo": "duda",
+  "casos": [
+   "casa"
+  ],
+  "tags": [
+   "#catastro",
+   "#vivienda",
+   "#hacienda",
+   "#enqueteafecta"
+  ],
+  "texto": "Hacienda ya ha puesto precio a tu casa, y lo ves gratis en dos minutos 🏠\n1️⃣ Entra en la web del Catastro y pulsa «Valor de referencia».\n2️⃣ Identifícate con los datos de tu DNI o con Cl@ve.\n3️⃣ Pon la referencia catastral de tu casa (sale buscando tu calle) y te da la cifra.\n📉 Sale de las ventas de tu zona, con un 10 % menos. No es el valor catastral del IBI.\n💶 Si compras por menos, pagas el impuesto como si costara ese valor. También al heredar o si te la regalan.\n📝 Si no estás de acuerdo, puedes pedir que lo corrijan con una tasación.\nEnvíaselo a quien esté a punto de comprar piso 👇",
+  "fuentes": "",
+  "img": "img/ig/DhXaT3qzzEz.jpg",
+  "enlace": "https://www.instagram.com/reel/DhXaT3qzzEz/"
+ },
+ {
+  "id": "DhVbDhpyqx9",
+  "fecha": "24 DIC",
+  "iso": "2026-12-24",
+  "titulo": "Una estafa por internet cada 73 segundos: qué hacer si te toca",
+  "tipo": "duda",
+  "casos": [],
+  "tags": [
+   "#ciberseguridad",
+   "#estafas",
+   "#banco",
+   "#enqueteafecta"
+  ],
+  "texto": "Una estafa cada 73 segundos: qué hacer si te toca\n\nEn España hubo el año pasado una estafa por internet cada 73 segundos 📱\n📩 Llegan así: un SMS «de tu banco», una llamada con su nombre en la pantalla o un duplicado de tu SIM.\n🔑 El código que te piden «para cancelar un cargo» es justo el que autoriza el pago.\n🚨 Si lo ves: avisa a tu banco sin esperar, guarda las pruebas y denuncia en la Policía o la Guardia Civil.\n💶 Si no autorizaste el pago, el banco te lo tiene que devolver como tarde el día hábil siguiente. Lo más que te pueden cobrar es 50 €, salvo negligencia grave, y eso lo tiene que demostrar el banco.\n🏦 Si no te lo devuelve: su atención al cliente (15 días hábiles) y después el Banco de España.\n☎️ Dudas: el 017 del INCIBE, gratis, de 8:00 a 23:00.",
+  "fuentes": "",
+  "img": "img/ig/DhVbDhpyqx9.jpg",
+  "enlace": "https://www.instagram.com/reel/DhVbDhpyqx9/"
+ },
+ {
+  "id": "DhU1ldBhlc_",
+  "fecha": "24 DIC",
+  "iso": "2026-12-24",
+  "titulo": "Ponerte malo al empezar las vacaciones: le pasa a 3 de cada 100",
+  "tipo": "duda",
+  "casos": [],
+  "tags": [
+   "#vacaciones",
+   "#salud",
+   "#enfermedaddelocio",
+   "#enqueteafecta"
+  ],
+  "texto": "Malo al empezar las vacaciones: le pasa a 3 de cada 100\n\n¿Por qué siempre te pones malo justo el día que empiezas las vacaciones? 🤒\n🏷️ Tiene nombre: lo llaman la enfermedad del ocio.\n🎓 Lo estudió en 2002 la Universidad de Tilburg: preguntó a unas 1.900 personas y a un 3 % le pasaba.\n🤕 Lo típico: dolor de cabeza, cansancio, dolores musculares y náuseas; en vacaciones, también resfriados y gripe.\n📉 Según los expertos, si paras de golpe, el estrés baja y tus defensas pueden bajar con él.\n😴 Lo que aconsejan los médicos: bajar el ritmo poco a poco los días antes y dormir bien.",
+  "fuentes": "",
+  "img": "img/ig/DhU1ldBhlc_.jpg",
+  "enlace": "https://www.instagram.com/reel/DhU1ldBhlc_/"
+ },
+ {
   "id": "DhS6NSxJ4Gf",
   "fecha": "23 DIC",
   "iso": "2026-12-23",
