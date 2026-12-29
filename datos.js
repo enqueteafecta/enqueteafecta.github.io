@@ -1,5 +1,103 @@
 window.VIDEOS = [
  {
+  "id": "Dhfrb1UOUVS",
+  "fecha": "28 DIC",
+  "iso": "2026-12-28",
+  "titulo": "Pensión con 15 o con 25 años cotizados: cuándo se queda en los mismos 1.019 €",
+  "tipo": "duda",
+  "casos": [
+   "trabajo"
+  ],
+  "tags": [
+   "#pensiones",
+   "#jubilacion",
+   "#cotizar",
+   "#enqueteafecta"
+  ],
+  "texto": "Con 15 años cotizados o con 25, la misma pensión: 1.019 €\n\nTú has cotizado 15 años. Tu vecino, ni un día. ¿Quién cobra más en 2027? Depende de una cosa 👀\n🧮 Tú, con 15 años: la mitad de tu base. Con una base de 1.300 €, son 650 € al mes en 14 pagas. Es un cálculo nuestro.\n🏠 Tu vecino, sin cotizar: hasta 717,50 € al mes, si tiene 65 años, lleva 10 viviendo en España y casi no tiene ingresos.\n➕ El complemento a mínimos le da la vuelta: si tienes 65 años o más, no tienes cónyuge y tus otros ingresos no pasan de 9.773 € al año, te suben hasta 1.019 €.\n📊 Con esa misma base, 20 años son 798 € y 25 años, 946 €. Con el complemento, las dos se quedan también en 1.019 €.\n⚠️ Si un año te pasas de ingresos, ese complemento se devuelve.\n📅 Él puede cobrar desde los 65. Tú, con 15 años cotizados, a los 67.\n📄 Mira cuántos años llevas en tu vida laboral.",
+  "fuentes": "",
+  "img": "img/ig/Dhfrb1UOUVS.jpg",
+  "enlace": "https://www.instagram.com/reel/Dhfrb1UOUVS/"
+ },
+ {
+  "id": "DhfJAhoBZNb",
+  "fecha": "28 DIC",
+  "iso": "2026-12-28",
+  "titulo": "Qué pasa con el pago de tu baja si faltas a la cita de la mutua",
+  "tipo": "duda",
+  "casos": [
+   "trabajo"
+  ],
+  "tags": [
+   "#bajalaboral",
+   "#mutua",
+   "#trabajo",
+   "#enqueteafecta"
+  ],
+  "texto": "Faltar a la mutua te puede costar 1.125 € al mes\n\nLa llamada perdida no te quita la baja. Faltar a la cita, sí te puede dejar sin cobrarla 📵\n📅 La mutua te tiene que citar con al menos 4 días hábiles de antelación y avisarte de lo que pasa si no vas.\n⛔ Si no vas, te paran el pago desde el día siguiente a la cita.\n📄 Tienes 10 días hábiles para justificarlo, por ejemplo con un informe de tu médico. Si lo justificas, te pagan los días parados.\n💶 Si no, pierdes la baja. Con una base de 1.500 €, son unos 1.125 € al mes desde el día 21. Es un cálculo nuestro.\n🩺 En una baja por enfermedad común, la mutua no te puede dar el alta: solo la propone.\nEnvíaselo a quien esté de baja ahora mismo 👇",
+  "fuentes": "",
+  "img": "img/ig/DhfJAhoBZNb.jpg",
+  "enlace": "https://www.instagram.com/reel/DhfJAhoBZNb/"
+ },
+ {
+  "id": "DhdiBzaht0X",
+  "fecha": "27 DIC",
+  "iso": "2026-12-27",
+  "titulo": "Si tu casero te trae un contrato nuevo antes de los cinco años, puedes decir que no",
+  "tipo": "duda",
+  "casos": [
+   "casa"
+  ],
+  "tags": [
+   "#alquiler",
+   "#casero",
+   "#vivienda",
+   "#enqueteafecta"
+  ],
+  "texto": "Contrato nuevo de alquiler: 18 € o 100 € más al mes\n\nSi tu casero te trae un contrato nuevo antes de los cinco años, puedes decirle que no 🏠\n📜 Puedes quedarte 5 años, o 7 si el casero es una empresa, sin firmar nada nuevo.\n📅 El alquiler solo sube una vez al año, y solo si tu contrato lo dice.\n📉 Hasta finales de 2027, como mucho un 2 %, salvo que pactes otra cosa. Y firmar uno nuevo es pactar otra cosa.\n💶 Ejemplo con 900 €: con el tope pagas 18 € más al mes (216 € al año). Si firmas por 1.000 €, son 100 € más (1.200 € al año). Es un cálculo nuestro.\n📍 En zonas tensionadas, como Barcelona, el precio nuevo por norma no puede pasar del que ya pagas.\n🧾 Los gastos de la inmobiliaria por hacer el contrato los paga el casero.\n⚠️ Si tu contrato ya ha cumplido todos sus años, ahí sí puede pedirte otro precio.",
+  "fuentes": "",
+  "img": "img/ig/DhdiBzaht0X.jpg",
+  "enlace": "https://www.instagram.com/reel/DhdiBzaht0X/"
+ },
+ {
+  "id": "DhdJeAXhG6X",
+  "fecha": "27 DIC",
+  "iso": "2026-12-27",
+  "titulo": "Quedarte 10 minutos más al día en el trabajo son 37 horas y media al año",
+  "tipo": "duda",
+  "casos": [
+   "trabajo"
+  ],
+  "tags": [
+   "#horasextra",
+   "#trabajo",
+   "#nomina",
+   "#enqueteafecta"
+  ],
+  "texto": "10 minutos más al día: 37 horas y media al año\n\nTe quedas diez minutos más cada día y al año son casi una semana de trabajo ⏰\n📅 Un año tiene unos 225 días de trabajo: diez minutos en cada uno son 37 horas y media.\n💶 Con el salario mínimo de 2026, unos 370 € brutos. Con el sueldo medio, unos 640 €. Es un cálculo nuestro.\n🧾 Esos minutos son horas extra: se pagan o se compensan con descanso.\n🕕 Tu empresa tiene que apuntar cada día a qué hora sales y guardarlo 4 años.\n⚖️ Si no te las pagan, tienes un año para reclamarlas.",
+  "fuentes": "",
+  "img": "img/ig/DhdJeAXhG6X.jpg",
+  "enlace": "https://www.instagram.com/reel/DhdJeAXhG6X/"
+ },
+ {
+  "id": "Dhcj-86hhxF",
+  "fecha": "27 DIC",
+  "iso": "2026-12-27",
+  "titulo": "Si tu banco quiebra, tienes cubiertos hasta 100.000 € por titular y por banco",
+  "tipo": "duda",
+  "casos": [],
+  "tags": [
+   "#banco",
+   "#ahorros",
+   "#ciberataque",
+   "#enqueteafecta"
+  ],
+  "texto": "Si cae tu banco, tienes 100.000 € cubiertos\n\nAbres la app del banco y te faltan 30.000 €. No significa que los hayas perdido 🏦\n💳 Si te sacan dinero sin tu permiso, el banco te lo devuelve, como tarde, al día hábil siguiente de avisar.\n📅 Tienes hasta 13 meses desde el cargo para avisar.\n⚠️ Si el banco demuestra negligencia grave por tu parte, lo pagas tú.\n☂️ Si el banco quiebra, el Fondo de Garantía cubre hasta 100.000 € por titular y por banco, y paga en 7 días hábiles.\n🧮 Con 130.000 € en el mismo banco, 30.000 € se quedan fuera. Es un cálculo nuestro.\n🏠 Si ese dinero es de vender tu casa, está cubierto entero durante 3 meses.\nEnvíaselo a quien tenga todos sus ahorros en un solo banco 👇",
+  "fuentes": "",
+  "img": "img/ig/Dhcj-86hhxF.jpg",
+  "enlace": "https://www.instagram.com/reel/Dhcj-86hhxF/"
+ },
+ {
   "id": "Dha9GQhKiiK",
   "fecha": "26 DIC",
   "iso": "2026-12-26",
