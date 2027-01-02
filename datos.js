@@ -1,5 +1,159 @@
 window.VIDEOS = [
  {
+  "id": "DhppyJlvlUS",
+  "fecha": "1 ENE",
+  "iso": "2027-01-01",
+  "titulo": "Borrarte del gimnasio: qué cambia según el día en que lo pides",
+  "tipo": "duda",
+  "casos": [],
+  "tags": [
+   "#gimnasio",
+   "#vivagym",
+   "#basicfit",
+   "#enqueteafecta"
+  ],
+  "texto": "Borrarte del gimnasio: mira qué día lo pides\n\nCronómetro en marcha: primero me apunto al gimnasio y después intento borrarme ⏱️\n🟢 Entrar, en la web de VivaGym: 4 pasos y el primer pago con tarjeta.\n🔴 Salir: otros 4 pasos. Lo que cambia es el calendario.\n📅 Si lo pides antes del 19, la baja es de ese mes. Si lo pides el 20 de enero, sigues hasta el 28 de febrero: 39 días y otra cuota.\n💶 La cuota anual de Basic-Fit son 52 semanas: 13 pagos de 25,99 €, unos 338 € sin contar la inscripción ni las ofertas. La baja se pide 4 semanas antes.\n↩️ Si te apuntas por internet, tienes 14 días para echarte atrás. Si ya has ido, te pueden cobrar la parte de esos días.\nNo me he apuntado de verdad: son los pasos y los plazos que ponen las dos cadenas en su web (29/12/2026).\nEnvíaselo a quien se vaya a apuntar al gimnasio en enero 👇",
+  "fuentes": "",
+  "img": "img/ig/DhppyJlvlUS.jpg",
+  "enlace": "https://www.instagram.com/reel/DhppyJlvlUS/"
+ },
+ {
+  "id": "DhpcYn4SmNq",
+  "fecha": "1 ENE",
+  "iso": "2027-01-01",
+  "titulo": "Devolver un regalo comprado por internet: 14 días desde que llega a casa",
+  "tipo": "duda",
+  "casos": [],
+  "tags": [
+   "#reyesmagos",
+   "#devoluciones",
+   "#regalos",
+   "#enqueteafecta"
+  ],
+  "texto": "Devolver un regalo: el plazo no empieza en Reyes\n\n¿Tienes un regalo escondido hasta Reyes? El plazo para devolverlo puede estar corriendo ya 🎁\n📦 Por internet: 14 días desde que te llega a casa. Si llegó el 22 de diciembre, acaba el 5 de enero.\n🏬 En tienda: si solo es que no gusta, la ley no obliga a cambiarlo. Manda lo que diga la tienda.\n📅 Hay tiendas que dan más días. Amazon, hasta el 6 de febrero en la mayoría de lo comprado entre el 1 de noviembre y el 6 de enero.\n💶 Si avisas dentro del plazo, te devuelven lo que pagaste y el envío normal. El envío de vuelta puede tocarte a ti.\n⚠️ Los 14 días no valen para todo: fuera lo personalizado, lo que caduca pronto y lo que venía precintado por higiene, o con música, vídeo o programas, si ya lo has abierto.\n🔧 Si falla o llega roto, va aparte: algo nuevo tiene 3 años de garantía.\nEnvíaselo a quien ya tiene los regalos escondidos en el armario 👇",
+  "fuentes": "",
+  "img": "img/ig/DhpcYn4SmNq.jpg",
+  "enlace": "https://www.instagram.com/reel/DhpcYn4SmNq/"
+ },
+ {
+  "id": "DhnZcMDRCB2",
+  "fecha": "31 DIC",
+  "iso": "2026-12-31",
+  "titulo": "Dividir la cuenta entre todos o pagar cada uno lo suyo: 28 € o 14 € en un ejemplo",
+  "tipo": "duda",
+  "casos": [],
+  "tags": [
+   "#restaurantes",
+   "#dinero",
+   "#amigos",
+   "#enqueteafecta"
+  ],
+  "texto": "Pediste agua y ensalada y pagas media copa de tu amigo\n\nSeis amigos, una cena de 168 € y la frase de siempre: «¿Dividimos entre seis?» 🍽️\n🥗 Pagando cada uno lo suyo, tú pones 14 €. A partes iguales, 28 €.\n🍹 En esos 28 € va media copa de tu amigo: 4,50 €. Y un tercio de entrecot, y un tercio de tarta.\n💶 El restaurante cobra lo mismo. Lo que cambia es quién pone qué: quien pidió entrecot, dos cañas, tarta y copa paga 17 € menos.\n📊 En un estudio en un restaurante de Israel (2004), los que dividían gastaron un 36 % más. Ojo: eran grupos que no se conocían, y entre amigos puede ser distinto.\n💧 El agua sin envasar te la tienen que ofrecer gratis: lo dice la ley.\nLa carta es de ejemplo; las cuentas son nuestras.",
+  "fuentes": "",
+  "img": "img/ig/DhnZcMDRCB2.jpg",
+  "enlace": "https://www.instagram.com/reel/DhnZcMDRCB2/"
+ },
+ {
+  "id": "Dhm3imYR6Y7",
+  "fecha": "31 DIC",
+  "iso": "2026-12-31",
+  "titulo": "Cómo mirar si pagas más potencia de luz de la que usas",
+  "tipo": "duda",
+  "casos": [
+   "casa"
+  ],
+  "tags": [
+   "#luz",
+   "#facturadelaluz",
+   "#ahorro",
+   "#enqueteafecta"
+  ],
+  "texto": "La cena de Nochebuena te chiva si pagas luz de más\n\nHorno y calefacción a la vez: esa noche tu contador apuntó un pico. Y ese pico te dice si pagas potencia que no usas 🔌\n1️⃣ Entra en la web de tu distribuidora (la de los cables, su nombre viene en tu factura) o en Datadis y busca «potencia máxima».\n2️⃣ Mira diciembre. En una casa de ejemplo: horno 2 kW, calefacción 1,5 y el resto 0,6. Pico: 4,1 kW.\n3️⃣ Compáralo con la potencia contratada. Esa casa tiene 5,75: le sobran más de 1,5 kW, y los paga todos los meses.\n💶 Cada kW de más son unos 36 € al año, con impuestos. Si baja a 4,6, paga unos 42 € menos al año. El cambio cuesta unos 11 €.\n⚠️ Ojo: cuenta el pico más alto de los últimos 12 meses, no solo el de diciembre. Si te quedas corto, salta la luz, y volver a subirla cuesta más.\nLa casa es de ejemplo; las cuentas son nuestras, con los precios de 2026.\n\nEnvíaselo a quien encendió el horno en Nochebuena 👇",
+  "fuentes": "",
+  "img": "img/ig/Dhm3imYR6Y7.jpg",
+  "enlace": "https://www.instagram.com/reel/Dhm3imYR6Y7/"
+ },
+ {
+  "id": "Dhk1Ddwhfwx",
+  "fecha": "30 DIC",
+  "iso": "2026-12-30",
+  "titulo": "Qué pasa con las vacaciones que no has gastado el 31 de diciembre",
+  "tipo": "duda",
+  "casos": [
+   "trabajo"
+  ],
+  "tags": [
+   "#vacaciones",
+   "#trabajo",
+   "#derechoslaborales",
+   "#enqueteafecta"
+  ],
+  "texto": "Si nadie te avisó, el 31 no borra tus vacaciones\n\nTe quedan 4 días de vacaciones y nadie en tu empresa te ha avisado 📅\n1️⃣ No te avisaron: no se pierden solos. Y es la empresa quien tiene que demostrar que avisó.\n2️⃣ Estuviste de baja y no pudiste cogerlos: hasta 18 meses más.\n3️⃣ Te avisaron a tiempo, pudiste y no quisiste: se pierden, salvo que tu convenio o un acuerdo diga otra cosa.\n💶 Con 1.500 € brutos al mes, 4 días son unos 200 €.\nEnvíaselo a ese compañero que siempre llega a diciembre con vacaciones sin gastar 👇",
+  "fuentes": "",
+  "img": "img/ig/Dhk1Ddwhfwx.jpg",
+  "enlace": "https://www.instagram.com/reel/Dhk1Ddwhfwx/"
+ },
+ {
+  "id": "DhkSwHpNQJ3",
+  "fecha": "30 DIC",
+  "iso": "2026-12-30",
+  "titulo": "Faltar a la cita de la mutua te puede costar 1.125 € al mes",
+  "tipo": "duda",
+  "casos": [
+   "trabajo"
+  ],
+  "tags": [
+   "#bajalaboral",
+   "#mutua",
+   "#trabajo",
+   "#enqueteafecta"
+  ],
+  "texto": "Faltar a la mutua te puede costar 1.125 € al mes\n\nLa llamada perdida no te quita la baja. Faltar a la cita, sí te puede dejar sin cobrarla 📵\n📅 La mutua te tiene que citar con al menos 4 días hábiles de antelación y avisarte de lo que pasa si no vas.\n⛔ Si no vas, te paran el pago desde el día siguiente a la cita.\n📄 Tienes 10 días hábiles para justificarlo, por ejemplo con un informe de tu médico. Si lo justificas, te pagan los días parados.\n💶 Si no, pierdes la baja. Con una base de 1.500 €, son unos 1.125 € al mes desde el día 21. Es un cálculo nuestro.\n🩺 En una baja por enfermedad común, la mutua no te puede dar el alta: solo la propone.\nEnvíaselo a quien esté de baja ahora mismo 👇",
+  "fuentes": "",
+  "img": "img/ig/DhkSwHpNQJ3.jpg",
+  "enlace": "https://www.instagram.com/reel/DhkSwHpNQJ3/"
+ },
+ {
+  "id": "DhiQQxoKkI8",
+  "fecha": "29 DIC",
+  "iso": "2026-12-29",
+  "titulo": "¿Te pueden subir el alquiler en enero? Depende de lo que diga tu contrato",
+  "tipo": "duda",
+  "casos": [
+   "casa"
+  ],
+  "tags": [
+   "#alquiler",
+   "#casero",
+   "#vivienda",
+   "#enqueteafecta"
+  ],
+  "texto": "Si tu contrato no lo dice, no te suben el alquiler\n\nTu casero te escribe en enero para subirte el alquiler. Todo depende de una frase de tu contrato 🏠\n📄 Si no dice nada de subidas, la subida anual es 0 € (contratos firmados desde abril de 2015).\n📈 Si dice que se actualiza cada año, como mucho un 2 % hasta el 31 de diciembre de 2027, salvo que firmes un acuerdo nuevo.\n📅 Una vez al año y el día que tu contrato cumple años, no porque sea enero.\n✍️ Te avisan por escrito, con el porcentaje. Lo pagas desde el mes siguiente.\n💶 Con 800 € de alquiler: te piden 32 € más al mes (4 %), pero con el tope son 16 €. Y sin esa frase, 0.",
+  "fuentes": "",
+  "img": "img/ig/DhiQQxoKkI8.jpg",
+  "enlace": "https://www.instagram.com/reel/DhiQQxoKkI8/"
+ },
+ {
+  "id": "DhhtvsSB2Q6",
+  "fecha": "29 DIC",
+  "iso": "2026-12-29",
+  "titulo": "15 años cotizados o ninguno: cuánto se puede cobrar de pensión en 2027",
+  "tipo": "duda",
+  "casos": [
+   "trabajo"
+  ],
+  "tags": [
+   "#pensiones",
+   "#jubilacion",
+   "#cotizar",
+   "#enqueteafecta"
+  ],
+  "texto": "Con 15 años cotizados o con 25, la misma pensión: 1.019 €\n\nTú has cotizado 15 años. Tu vecino, ni un día. ¿Quién cobra más en 2027? Depende de una cosa 👀\n🧮 Tú, con 15 años: la mitad de tu base. Con una base de 1.300 €, son 650 € al mes en 14 pagas. Es un cálculo nuestro.\n🏠 Tu vecino, sin cotizar: hasta 717,50 € al mes, si tiene 65 años, lleva 10 viviendo en España y casi no tiene ingresos.\n➕ El complemento a mínimos le da la vuelta: si tienes 65 años o más, no tienes cónyuge y tus otros ingresos no pasan de 9.773 € al año, te suben hasta 1.019 €.\n📊 Con esa misma base, 20 años son 798 € y 25 años, 946 €. Con el complemento, las dos se quedan también en 1.019 €.\n⚠️ Si un año te pasas de ingresos, ese complemento se devuelve.\n📅 Él puede cobrar desde los 65. Tú, con 15 años cotizados, a los 67.\n📄 Mira cuántos años llevas en tu vida laboral.",
+  "fuentes": "",
+  "img": "img/ig/DhhtvsSB2Q6.jpg",
+  "enlace": "https://www.instagram.com/reel/DhhtvsSB2Q6/"
+ },
+ {
   "id": "Dhfrb1UOUVS",
   "fecha": "28 DIC",
   "iso": "2026-12-28",
